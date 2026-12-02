@@ -1,0 +1,102 @@
+/* media-clean.css - loaded by /media/ only.
+   2 Dec 2026, WELI: "Yes, rebuild both" (house rule 17: no generated look; clean, human-made).
+   Removes from this page: the aurora and glitter backdrops, the hero gradient, frosted glass on the
+   header and seven panel types, gradient fills on chart bars, glowing map points, 24-32px corners
+   with deep drop shadows, and the scroll-reveal that hid 75 elements until scrolled into view.
+   Keeps the page's own colours: warm paper, maroon, near-black header, warm-white panels, ink,
+   gold #b79a72, blue #4a5f8a, red #9e3a43 (drweli.com colours stay, LIVE-TRUTH s10). */
+
+html body.media-page {
+  background: #f7f2eb !important;            /* the page's own paper tone, flat */
+}
+
+body.media-page .site-header,
+body.media-page .media-header {
+  background: #111111 !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+body.media-page .media-aurora,
+body.media-page .media-glitter-field {
+  display: none !important;
+}
+
+body.media-page .media-dashboard-hero {
+  background: #2a141a !important;            /* the hero's own maroon, one tone */
+}
+
+/* the panel on the dark hero: a quiet surface */
+body.media-page .media-command-panel {
+  background: rgba(255, 255, 255, 0.05) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+
+/* the panels on paper: solid warm white, a hairline, small corners */
+body.media-page .media-lens article,
+body.media-page .media-story-card,
+body.media-page .data-panel,
+body.media-page .media-impact,
+body.media-page .media-sentiment,
+body.media-page .media-why {
+  background: #fffbf6 !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  border: 1px solid rgba(20, 18, 16, 0.10) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+
+/* reel and carousel tiles: one flat tone each */
+body.media-page .reel-visual,
+body.media-page .carousel-visual {
+  background: #ece4dc !important;
+  border-radius: 8px !important;
+}
+body.media-page .reel-visual.gold   { background: #d4c1a5 !important; }
+body.media-page .reel-visual.violet { background: #c9c7cc !important; }
+
+/* chart bars: flat fills; a bar's length carries the data, a gradient adds nothing */
+body.media-page .chart-row i,
+body.media-page .bar i {
+  background: #b79a72 !important;
+  box-shadow: none !important;
+}
+body.media-page .sentiment-row:nth-child(2) .bar i { background: #4a5f8a !important; }
+body.media-page .sentiment-row:nth-child(3) .bar i { background: #9e3a43 !important; }
+
+/* map points: plain dots */
+body.media-page .map-point {
+  box-shadow: none !important;
+}
+
+/* everything visible on arrival */
+body.media-page .reveal-media,
+body.media-page .site-reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* the glows drawn by pseudo-elements: hero light, card halos, section washes */
+body.media-page .media-dashboard-hero::after,
+body.media-page .media-hero-copy::before,
+body.media-page .media-command-panel::before,
+body.media-page .site-reveal::after,
+body.media-page .media-sentiment::before,
+body.media-page .media-why::before,
+body.media-page .site-book-band::before {
+  background: none !important;
+  filter: none !important;
+  box-shadow: none !important;
+}
+
+/* buttons: plain, small corners, the same as /music/ */
+body.media-page .btn {
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}

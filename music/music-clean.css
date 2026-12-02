@@ -1,0 +1,61 @@
+/* music-clean.css - loaded by /music/ only.
+   2 Dec 2026, WELI: "Yes, rebuild both" (house rule 17: no generated look; clean, human-made).
+   Removes from this page: the three colour-glow backdrop, frosted glass, gradient panels and buttons,
+   28px corners and deep drop shadows, pill-shaped chips. Keeps the page's own colours
+   (drweli.com colours stay, LIVE-TRUTH s10) and the brushed-metal WildWooHoo mark (s10). */
+
+html body.music-page {
+  background: #071019 !important;            /* the page's own base, without the colour glows */
+}
+
+body.music-page .music-panel,
+body.music-page .music-player-panel,
+body.music-page .music-bookings-band {
+  background: #0c1824 !important;            /* one step above the base: a surface, not a glass */
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.11) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+body.music-page .music-mini-player {
+  background: #0c1824 !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.11) !important;
+  box-shadow: none !important;
+}
+
+/* the primary action: one solid accent, the page's teal */
+body.music-page .music-button {
+  background: #67ecd4 !important;
+  color: #071019 !important;
+  border: 0 !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+body.music-page .music-button:hover,
+body.music-page .music-button:focus-visible {
+  background: #8af1df !important;
+}
+
+/* the secondary action: an outline, so the eye finds one primary */
+body.music-page .music-button-secondary {
+  background: transparent !important;
+  color: #f4f7fb !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+body.music-page .music-chip {
+  border-radius: 4px !important;
+  background: transparent !important;
+}
+
+body.music-page .music-platform-link {
+  border-radius: 8px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
