@@ -1,0 +1,85 @@
+/* drweli.com /media/ on the light system (14 Dec 2026). Loaded after light.css; tokens come from there. */
+
+/* ---------- The numbers ---------- */
+.stats strong { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.15; letter-spacing: -.02em; margin-bottom: 2px; }
+.stats ul { padding-bottom: 14px; }
+.stats-note { margin: 0; padding-bottom: 20px; font-size: .8125rem; }
+@media (max-width: 520px) { .stats ul { grid-template-columns: 1fr 1fr; gap: 16px 14px; } }
+
+/* ---------- Map ---------- */
+.block-title { font-size: var(--fs-h2); margin-bottom: clamp(24px, 3vw, 36px); }
+.map-wrap { position: relative; width: 100%; max-width: 940px; margin: 0 auto; aspect-ratio: 2 / 1; }
+.world-map-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: .2; }
+.map-point { position: absolute; z-index: 2; width: 12px; height: 12px; border-radius: 50%; background: var(--cobalt); border: 2px solid var(--white); box-sizing: content-box; transform: translate(-50%, -50%); }
+/* The 950x620 map is letterboxed in the 2:1 box: it spans 11.7% to 88.3% of the width.
+   Brazil, Japan and Australia moved onto their countries on 14 Dec 2026 (they sat off them). */
+.map-point.north-america { top: 36.5%; left: 23.5%; }
+.map-point.south-america { top: 62.1%; left: 37.5%; }
+.map-point.europe { top: 31.5%; left: 50.5%; }
+.map-point.asia { top: 33.1%; left: 78%; }
+.map-point.australia { top: 73.4%; left: 80.2%; }
+/* a tap shows the name on phones; with a mouse the browser's own tooltip does */
+@media (hover: none) {
+  .map-point:hover::after { content: attr(title); position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); width: max-content; max-width: 160px; padding: 5px 8px; border-radius: 6px; background: var(--ink); color: var(--white); font-size: .75rem; line-height: 1.35; text-align: center; }
+  .map-point.asia:hover::after, .map-point.australia:hover::after { left: auto; right: 0; transform: none; }
+}
+.map-note { max-width: 62ch; margin: 22px auto 0; text-align: center; font-size: var(--fs-small); }
+
+/* ---------- Bars ---------- */
+.sentiment-bars, .chart { margin-top: 24px; border-top: 1px solid var(--line); }
+.sentiment-row, .chart-row { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr) 4rem; gap: 6px 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.sentiment-row > span, .chart-row > span { color: var(--ink); font-weight: 500; font-size: var(--fs-small); }
+.sentiment-row > em, .chart-row > em { font-style: normal; text-align: right; font-size: var(--fs-small); }
+.sentiment-row .bar, .chart-row > div { height: 8px; border-radius: 999px; background: var(--mist); overflow: hidden; }
+.sentiment-row .bar i, .chart-row > div i { display: block; height: 100%; width: var(--w); border-radius: inherit; background: var(--cobalt); }
+@media (max-width: 560px) {
+  .sentiment-row, .chart-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .sentiment-row .bar, .chart-row > div { grid-column: 1 / -1; grid-row: 2; }
+  .sentiment-row > em, .chart-row > em { grid-column: 2; grid-row: 1; }
+}
+.chart + .pull { margin-top: 28px; }
+.spread-title { max-width: 18ch; }
+
+/* ---------- Filters ---------- */
+.media-filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.media-filter { min-height: 40px; padding: 8px 16px; font: 500 var(--fs-small)/1.2 var(--font); color: var(--ink); background: var(--white); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.media-filter:hover { border-color: var(--cobalt); color: var(--cobalt); }
+.media-filter.is-active { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+
+/* ---------- Cards (media.js sets display:flex or none on each) ---------- */
+.media-story-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.media-story-card { display: flex; flex-direction: column; min-width: 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.media-story-card.hero-card { grid-column: span 2; }
+.story-visual { position: relative; aspect-ratio: 16 / 9; background: var(--mist); }
+.story-visual iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.story-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 9px; padding: 18px 20px 20px; }
+.story-copy p { margin: 0; font-size: var(--fs-small); line-height: 1.55; }
+.story-copy .story-outlet { display: flex; align-items: center; gap: 10px; }
+.story-outlet img { width: 28px; height: 28px; flex: none; padding: 3px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
+.story-copy .story-chip { margin: 0; font: 600 var(--fs-label)/1.4 var(--font); color: var(--ink); }
+.story-copy h3 { font-size: 1.0625rem; line-height: 1.3; }
+.story-open { margin-top: auto; padding: 8px 0 2px; font: 600 var(--fs-small)/1.2 var(--font); color: var(--cobalt); background: none; border: 0; border-bottom: 1px solid currentColor; border-radius: 0; cursor: pointer; }
+.story-open:hover { border-bottom-width: 2px; }
+.story-logged { margin-top: auto; padding-top: 8px; font-size: .8125rem; }
+@media (max-width: 1040px) { .media-story-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .media-story-grid { grid-template-columns: minmax(0, 1fr); } .media-story-card.hero-card { grid-column: auto; } }
+
+/* ---------- Outlet names ---------- */
+.outlets { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.outlets li { padding: 7px 13px; border-radius: 999px; background: var(--mist); color: var(--ink); font-size: var(--fs-small); }
+
+/* ---------- Full archive: dense and scannable (WELI, 19 June 2026) ---------- */
+.archive-group { margin-top: 36px; }
+.archive-group:first-of-type { margin-top: 0; }
+.archive-group > h3 { margin-bottom: 14px; font-size: 1.125rem; }
+.archive-group .media-story-grid { grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 10px; }
+.archive-group .media-story-card { border-radius: 12px; }
+.archive-group .story-copy { gap: 6px; padding: 14px 16px 16px; }
+.archive-group h4 { margin: 0; font: 600 .9375rem/1.3 var(--font); color: var(--ink); }
+.archive-group .story-copy p { font-size: .8125rem; line-height: 1.45; }
+.archive-group .story-copy .story-chip { font-size: .8125rem; font-weight: 500; color: var(--ink-soft); }
+.archive-group .story-open { font-size: .8125rem; }
+@media (max-width: 620px) { .archive-group .story-copy { gap: 4px; padding: 12px 14px; } .archive-group .media-story-grid { gap: 8px; } .archive-group .story-logged { padding-top: 2px; } }
+/* a group with every card filtered out steps aside */
+.archive-group:not(:has(.media-story-card:not([style*="display: none"]))) { display: none; }
+.media-note { max-width: 74ch; margin: 28px 0 0; font-size: var(--fs-small); }

@@ -5,10 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enquire: book Dr WELI for speaking, workshops, performance</title>
 <meta name="description" content="Enquire about live performances, workshops, programs, and creative collaborations with Dr Weliton Menário Costa (WELI)." />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20260521a">
-<link rel="stylesheet" href="/site-archive.css?v=20260731">
-<link rel="stylesheet" href="/assets/css/contact-hub.css?v=20260731">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="theme-color" content="#F8F9FB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..112,400..650&display=swap">
+<link rel="stylesheet" href="/assets/css/light.css?v=20261214a">
+<link rel="stylesheet" href="/assets/css/light-enquire.css?v=20261214a">
 <!-- BEGIN: SEO-INJECT -->
 <link rel="canonical" href="https://drweli.com/enquire/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -16,7 +19,6 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="shortcut icon" href="/favicon.ico">
-<meta name="theme-color" content="#FFD33A">
 <meta name="author" content="Dr WELI">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -54,54 +56,53 @@
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WRQ9VJ2S76"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WRQ9VJ2S76');</script>
-<link rel="stylesheet" href="/refine.css?v=20261120b">
 </head>
 <body class="contact-page">
-
-<!-- ===== UTILITY RIBBON ===== -->
-<div class="site-ribbon">
-  <div class="left">
-    <span><span class="pulse"></span><span class="live">Open</span></span>
-    <span class="meta">WELI · Enquire</span>
-    <span class="meta">Proposal within two working days</span>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap site-head-bar">
+    <a class="brand" href="/">WELI</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/music/">Music</a>
+      <a href="/program/">Speaking and workshops</a>
+      <a href="/bioacoustics/">Bioacoustics</a>
+      <a href="/media/">Press</a>
+      <a href="/academic/">Academic</a>
+      <a class="btn nav-cta" href="/enquire/" aria-current="page">Enquire</a>
+    </nav>
+    <a class="btn head-cta" href="/enquire/">Enquire</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
-  <div class="right">
-    <span class="meta">Sydney | Canberra · Worldwide</span>
-    <span class="clock" id="siteClock">00:00:00</span>
-  </div>
-</div>
-
-<header class="site-header">
-  <a class="brand" href="/">WELI</a>
 </header>
 
-<main class="contact-shell">
+<main id="main">
 
-  <!-- ===== INTRO BAND ===== -->
-  <section class="contact-intro-band">
-    <div class="contact-intro-meta">
-      <span class="contact-kicker">Enquire / 06</span>
-      <h1>Book WELI</h1>
-      <p class="lead">Book me for a school workshop, a keynote, a university session, a live performance or a commission. Tell me what you want to book and the result you need, and I reply with a proposal built around it, within two working days. Smaller budgets are welcome, I scale to schools, community and not-for-profits.</p>
-      <div class="contact-signal-strip">
-        <span>Keynotes</span>
-        <span>School and university workshops</span>
-        <span>Live performance</span>
-        <span>Science-art commissions</span>
-        <span>Press and media</span>
-      </div>
+<section class="masthead">
+  <div class="wrap hero enquire-hero">
+    <div>
+      <p class="kicker">Enquire</p>
+      <h1>Book WELI.</h1>
+      <p class="lede">Book me for a school workshop, a keynote, a university session, a live performance or a commission.</p>
+      <p class="deal">Tell me what you want to book and the result you need. I reply within two working days with a proposal built around it.</p>
+      <p class="deal">Smaller budgets are welcome: I scale to schools, community groups and not-for-profits.</p>
     </div>
-  </section>
+    <ul class="services">
+      <li>Keynotes</li>
+      <li>School and university workshops</li>
+      <li>Live performance</li>
+      <li>Science-art commissions</li>
+      <li>Press and media</li>
+    </ul>
+  </div>
+</section>
 
-  <!-- ===== FORM (full width) ===== -->
-  <section class="contact-hero">
-
-    <!-- FORM -->
+<section class="section form-section" aria-label="Enquiry form">
+  <div class="wrap enquiry">
     <div class="contact-form-panel">
       <form class="contact-form" action="https://formspree.io/f/mbdzlpgp" method="POST" accept-charset="UTF-8" autocomplete="on">
 
         <div class="contact-step">
-          <p class="contact-step-title"><span>01 / What do you want to book?</span></p>
+          <h2 class="contact-step-title"><span class="step-n">1</span> What do you want to book?</h2>
           <div class="contact-choice-grid">
             <label class="contact-choice">
               <input type="radio" name="intent" value="music">
@@ -118,30 +119,30 @@
 
         <div id="musicFields" class="contact-dynamic" hidden>
           <input type="hidden" name="form_type" value="music">
-          <p class="contact-step-title"><span>02 / Your details</span></p>
-          <div class="contact-grid">
-            <div class="contact-field">
-              <label>Full name</label>
-              <input type="text" name="full_name" required>
+          <h2 class="contact-step-title"><span class="step-n">2</span> Your details</h2>
+          <div class="contact-grid form">
+            <div class="contact-field field">
+              <label for="m-full_name">Full name</label>
+              <input id="m-full_name" type="text" name="full_name" required>
             </div>
-            <div class="contact-field">
-              <label>Email</label>
-              <input type="email" name="email" required>
+            <div class="contact-field field">
+              <label for="m-email">Email</label>
+              <input id="m-email" type="email" name="email" required>
             </div>
-            <div class="contact-field">
-              <label>Phone</label>
-              <div style="display:flex;gap:6px">
-                <input type="text" name="phone_code" placeholder="+61" style="width:70px">
-                <input type="tel" name="phone" placeholder="Number">
+            <div class="contact-field field">
+              <label for="m-phone">Phone</label>
+              <div class="phone-row">
+                <input type="text" name="phone_code" placeholder="+61" aria-label="Country code">
+                <input id="m-phone" type="tel" name="phone" placeholder="Number">
               </div>
             </div>
-            <div class="contact-field">
-              <label>Location</label>
-              <input type="text" name="location" placeholder="City, Country">
+            <div class="contact-field field">
+              <label for="m-location">Location</label>
+              <input id="m-location" type="text" name="location" placeholder="City, Country">
             </div>
-            <div class="contact-field">
-              <label>Budget</label>
-              <select name="budget">
+            <div class="contact-field field">
+              <label for="m-budget">Budget</label>
+              <select id="m-budget" name="budget">
                 <option value="">Select range</option>
                 <option>Not sure yet</option>
                 <option>Under $1,000</option>
@@ -151,21 +152,21 @@
                 <option>$15,000 or more</option>
               </select>
             </div>
-            <div class="contact-field">
-              <label>Type</label>
-              <select name="type">
+            <div class="contact-field field">
+              <label for="m-type">Type</label>
+              <select id="m-type" name="type">
                 <option>Performance</option>
                 <option>Collaboration</option>
                 <option>Media / Press</option>
               </select>
             </div>
-            <div class="contact-field">
-              <label>Date or timeframe</label>
-              <input type="text" name="event_date" placeholder="e.g. 14 March, or flexible">
+            <div class="contact-field field">
+              <label for="m-event_date">Date or timeframe</label>
+              <input id="m-event_date" type="text" name="event_date" placeholder="e.g. 14 March, or flexible">
             </div>
-            <div class="contact-field">
-              <label>Decide by</label>
-              <select name="decide_by">
+            <div class="contact-field field">
+              <label for="m-decide_by">Decide by</label>
+              <select id="m-decide_by" name="decide_by">
                 <option value="">Select</option>
                 <option>This week</option>
                 <option>This month</option>
@@ -173,56 +174,56 @@
                 <option>Still exploring</option>
               </select>
             </div>
-            <div class="contact-field full">
-              <label>What result do you need?</label>
-              <textarea name="outcome" required placeholder="What should this achieve, what do you want people to take away, and why WELI? I build the proposal around this."></textarea>
+            <div class="contact-field field full">
+              <label for="m-outcome">What result do you need?</label>
+              <textarea id="m-outcome" name="outcome" required placeholder="What should this achieve, what do you want people to take away, and why WELI? I build the proposal around this."></textarea>
             </div>
-            <div class="contact-field full">
-              <label>Anything else</label>
-              <textarea name="details" placeholder="Private or public event, city, venue, audience size, set length, technical needs"></textarea>
+            <div class="contact-field field full">
+              <label for="m-details">Anything else</label>
+              <textarea id="m-details" name="details" placeholder="Private or public event, city, venue, audience size, set length, technical needs"></textarea>
             </div>
           </div>
         </div>
 
         <div id="engagementFields" class="contact-dynamic" hidden>
           <input type="hidden" name="form_type" value="engagement">
-          <p class="contact-step-title"><span>02 / Your details</span></p>
-          <div class="contact-grid">
-            <div class="contact-field">
-              <label>Full name</label>
-              <input type="text" name="full_name" required>
+          <h2 class="contact-step-title"><span class="step-n">2</span> Your details</h2>
+          <div class="contact-grid form">
+            <div class="contact-field field">
+              <label for="e-full_name">Full name</label>
+              <input id="e-full_name" type="text" name="full_name" required>
             </div>
-            <div class="contact-field">
-              <label>Email</label>
-              <input type="email" name="email" required>
+            <div class="contact-field field">
+              <label for="e-email">Email</label>
+              <input id="e-email" type="email" name="email" required>
             </div>
-            <div class="contact-field">
-              <label>Phone</label>
-              <div style="display:flex;gap:6px">
-                <input type="text" name="phone_code" placeholder="+61" style="width:70px">
-                <input type="tel" name="phone" placeholder="Number">
+            <div class="contact-field field">
+              <label for="e-phone">Phone</label>
+              <div class="phone-row">
+                <input type="text" name="phone_code" placeholder="+61" aria-label="Country code">
+                <input id="e-phone" type="tel" name="phone" placeholder="Number">
               </div>
             </div>
-            <div class="contact-field">
-              <label>Location</label>
-              <input type="text" name="location" placeholder="City, Country">
+            <div class="contact-field field">
+              <label for="e-location">Location</label>
+              <input id="e-location" type="text" name="location" placeholder="City, Country">
             </div>
-            <div class="contact-field">
-              <label>Organisation</label>
-              <input type="text" name="organisation" placeholder="Optional">
+            <div class="contact-field field">
+              <label for="e-organisation">Organisation</label>
+              <input id="e-organisation" type="text" name="organisation" placeholder="Optional">
             </div>
-            <div class="contact-field">
-              <label>Audience</label>
-              <select name="audience">
+            <div class="contact-field field">
+              <label for="e-audience">Audience</label>
+              <select id="e-audience" name="audience">
                 <option>Corporate or conference</option>
                 <option>University or student experience</option>
                 <option>School or STEAM</option>
                 <option>Science-art commission or residency</option>
               </select>
             </div>
-            <div class="contact-field">
-              <label>Your role</label>
-              <select name="role">
+            <div class="contact-field field full">
+              <label for="e-role">Your role</label>
+              <select id="e-role" name="role">
                 <option>HR / People &amp; Culture</option>
                 <option>Event Coordinator / Producer</option>
                 <option>Student Experience</option>
@@ -232,9 +233,9 @@
                 <option>Funder / Partner</option>
               </select>
             </div>
-            <div class="contact-field">
-              <label>Type</label>
-              <select name="engagement_type">
+            <div class="contact-field field full">
+              <label for="e-engagement_type">Type</label>
+              <select id="e-engagement_type" name="engagement_type">
                 <option>Conference keynote or energiser (a short reset session)</option>
                 <option>Workshop</option>
                 <option>School incursion</option>
@@ -242,13 +243,13 @@
                 <option>One-off creative project or ongoing collaboration</option>
               </select>
             </div>
-            <div class="contact-field">
-              <label>Audience size</label>
-              <input type="text" name="audience_size" placeholder="e.g. 50, 200, 1000+">
+            <div class="contact-field field">
+              <label for="e-audience_size">Audience size</label>
+              <input id="e-audience_size" type="text" name="audience_size" placeholder="e.g. 50, 200, 1000+">
             </div>
-            <div class="contact-field">
-              <label>Budget</label>
-              <select name="budget">
+            <div class="contact-field field">
+              <label for="e-budget">Budget</label>
+              <select id="e-budget" name="budget">
                 <option value="">Select range</option>
                 <option>Not sure yet</option>
                 <option>Under $1,000</option>
@@ -258,13 +259,13 @@
                 <option>$15,000 or more</option>
               </select>
             </div>
-            <div class="contact-field">
-              <label>Date or timeframe</label>
-              <input type="text" name="event_date" placeholder="e.g. Term 2, or 14 March">
+            <div class="contact-field field">
+              <label for="e-event_date">Date or timeframe</label>
+              <input id="e-event_date" type="text" name="event_date" placeholder="e.g. Term 2, or 14 March">
             </div>
-            <div class="contact-field">
-              <label>Decide by</label>
-              <select name="decide_by">
+            <div class="contact-field field">
+              <label for="e-decide_by">Decide by</label>
+              <select id="e-decide_by" name="decide_by">
                 <option value="">Select</option>
                 <option>This week</option>
                 <option>This month</option>
@@ -272,13 +273,13 @@
                 <option>Still exploring</option>
               </select>
             </div>
-            <div class="contact-field full">
-              <label>What result do you need?</label>
-              <textarea name="outcome" required placeholder="What should this achieve, what do you want your audience to take away, and why WELI? I build the proposal around this."></textarea>
+            <div class="contact-field field full">
+              <label for="e-outcome">What result do you need?</label>
+              <textarea id="e-outcome" name="outcome" required placeholder="What should this achieve, what do you want your audience to take away, and why WELI? I build the proposal around this."></textarea>
             </div>
-            <div class="contact-field full">
-              <label>Goals</label>
-              <div class="contact-goals">
+            <div class="contact-field field full">
+              <span class="field-label" id="e-goals">Goals</span>
+              <div class="contact-goals goals" role="group" aria-labelledby="e-goals">
                 <label><input type="checkbox" name="goals[]" value="engagement"> Engagement</label>
                 <label><input type="checkbox" name="goals[]" value="creativity"> Creativity</label>
                 <label><input type="checkbox" name="goals[]" value="wellbeing"> Wellbeing</label>
@@ -288,34 +289,34 @@
                 <label><input type="checkbox" name="goals[]" value="funding_partnership"> Funding / partnership support</label>
               </div>
             </div>
-            <div class="contact-field full">
-              <label>Details</label>
-              <textarea name="details" placeholder="Context, timeline, location, audience profile, desired outcomes, and any budget/funding constraints"></textarea>
+            <div class="contact-field field full">
+              <label for="e-details">Details</label>
+              <textarea id="e-details" name="details" placeholder="Context, timeline, location, audience profile, desired outcomes, and any budget/funding constraints"></textarea>
             </div>
           </div>
         </div>
 
         <div class="contact-submit-row">
-          <button class="btn btn-primary" type="submit">Send booking enquiry →</button>
-          <p class="contact-note">You get a proposal within two working days</p>
+          <button class="btn btn-primary" type="submit">Send booking enquiry</button>
+          <p class="contact-note">You get a proposal within two working days.</p>
         </div>
 
         <p id="contactPreview" class="contact-preview"></p>
 
       </form>
     </div>
+  </div>
+</section>
 
-  </section>
-
-  <!-- ===== EMAIL + SOCIALS BAND (under form, horizontal) ===== -->
-  <section class="contact-side">
-    <div class="contact-side-card contact-direct">
-      <p class="label">Email directly</p>
+<section class="section after-form" aria-label="Other ways to reach WELI">
+  <div class="wrap contact-side cards">
+    <div class="card contact-direct">
+      <h2>Email directly</h2>
       <a href="mailto:bookings@drweli.com">bookings@drweli.com</a>
-      <p>Skip the form if you'd rather just write, same inbox, same reply.</p>
+      <p>Skip the form if you'd rather just write. Same inbox, same reply.</p>
     </div>
-    <div class="contact-side-card">
-      <p class="label">Stay connected</p>
+    <div class="card">
+      <h2>Stay connected</h2>
       <div class="contact-social-grid contact-social-grid--icons">
         <a href="https://www.instagram.com/welimusic/" target="_blank" rel="noopener" class="contact-social-link" aria-label="Instagram" title="Instagram">
           <svg class="contact-social-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.25.07 1.63.07 4.81s0 3.56-.07 4.81c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.25.06-1.63.07-4.81.07s-3.56 0-4.81-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.22 2.2 12s0-3.56.07-4.81c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.44 2.2 8.82 2.2 12 2.2M12 0C8.74 0 8.33 0 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.67 1.34 1.07 2.13 1.38.76.3 1.64.5 2.91.56C8.33 24 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.67-.67 1.07-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.13C20.32 1.35 19.65.94 18.86.63 18.1.33 17.22.13 15.95.07 14.67 0 14.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32A6.16 6.16 0 0 0 12 5.84zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
@@ -337,35 +338,58 @@
         </a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== CLOSING BAND ===== -->
-  <section class="site-book-band" style="margin-top:80px">
-    <div class="site-book-band-inner">
-      <div>
-        <div class="site-book-stamp">What happens next</div>
-        <h2>Within two working days, a proposal built around the result you asked for.</h2>
-        <p>I read every enquiry myself and reply from this inbox, whether it is a booking, a commission or press.</p>
-      </div>
-      <a class="site-cta-button" href="mailto:bookings@drweli.com">
-        <span>Direct email</span>
-        <svg viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.4">
-          <line x1="0" y1="6" x2="24" y2="6"/>
-          <polyline points="18,1 24,6 18,11"/>
-        </svg>
-      </a>
+<section class="band enquire-band" aria-labelledby="next">
+  <div class="wrap band-inner">
+    <div>
+      <p class="kicker">What happens next</p>
+      <h2 id="next">Within two working days, a proposal built around the result you asked for.</h2>
+      <p>I read every enquiry myself and reply from this inbox, whether it is a booking, a commission or press.</p>
     </div>
-  </section>
-
-<!-- ===== LEGAL FOOTER ===== -->
-<footer class="site-legal-footer" style="max-width:1280px;margin:56px auto 0;padding:20px 28px 28px;border-top:1px solid rgba(127,127,127,.18);font-size:12px;color:rgba(127,127,127,.85);text-align:center;letter-spacing:.04em;font-family:'Inter',system-ui,-apple-system,sans-serif;">
-  WildWooHoo · ABN 61 239 662 726
-</footer>
+    <a class="btn" href="mailto:bookings@drweli.com">Direct email</a>
+  </div>
+</section>
 
 </main>
 
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-name">Dr WELI</div>
+        <p>Scientist and sci pop artist. Based in Sydney, working in Canberra and Australia-wide. Founder of <a href="https://wildwoohoo.com/">WildWooHoo</a>.</p>
+      </div>
+      <div class="foot-menus">
+        <div>
+          <p class="foot-h">Speaking and workshops</p>
+          <a href="/program/corporate/">Corporate</a>
+          <a href="/program/universities/">Universities</a>
+          <a href="/program/schools/">Schools</a>
+          <a href="/program/science-art/">Science &times; Art</a>
+        </div>
+        <div>
+          <p class="foot-h">Work</p>
+          <a href="/music/">Music</a>
+          <a href="/bioacoustics/">Bioacoustics project</a>
+          <a href="/media/">Press</a>
+          <a href="/press/">Press kit</a>
+          <a href="/academic/">Academic</a>
+        </div>
+        <div>
+          <p class="foot-h">Contact</p>
+          <a href="/enquire/">Enquire</a>
+          <a href="mailto:bookings@drweli.com">bookings@drweli.com</a>
+          <a href="https://wildwoohoo.com/">wildwoohoo.com</a>
+          <a href="/">Home</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>WildWooHoo &middot; ABN 61 239 662 726</span></div>
+  </div>
+</footer>
+<script src="/assets/js/light.js?v=20261214a" defer></script>
 <script src="/assets/js/contact-hub.js"></script>
-<script src="/site-clock.js?v=20261120c"></script>
-<script src="/site-effects.js?v=20261120c"></script>
 </body>
 </html>

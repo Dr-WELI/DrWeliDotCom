@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>School science incursions, Sydney and Canberra · Dr WELI</title>
 <meta name="description" content="Science incursions and STEAM workshops: students move, sing and make, from award-winning kangaroo research. Primary and lower-secondary. Australia-wide." />
-<link rel="stylesheet" href="/styles.css" />
-<link rel="stylesheet" href="/program/program.css" />
-<link rel="stylesheet" href="/program/program-archive.css?v=20260731" />
+<script>document.documentElement.classList.add('js')</script>
+<meta name="theme-color" content="#F8F9FB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..112,400..650&display=swap">
+<link rel="stylesheet" href="/assets/css/light.css?v=20261214a">
+<link rel="stylesheet" href="/assets/css/light-program.css?v=20261214a">
 <!-- BEGIN: SEO-INJECT -->
 <link rel="canonical" href="https://drweli.com/program/schools/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -15,7 +19,6 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="shortcut icon" href="/favicon.ico">
-<meta name="theme-color" content="#FFD33A">
 <meta name="author" content="Dr WELI">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -93,7 +96,7 @@
         {"@type": "Question", "name": "What is a school incursion?", "acceptedAnswer": {"@type": "Answer", "text": "An incursion is an in-school program. Dr WELI comes to your school and runs Kangaroo Time Kids, turning animal-behaviour science into music, dance and embodied learning, so students take part with their bodies and meet the research through play."}},
         {"@type": "Question", "name": "What year levels is it for?", "acceptedAnswer": {"@type": "Answer", "text": "Primary and lower-secondary students. Formats run from whole-school assemblies to STEAM classroom sessions and festival keynotes."}},
         {"@type": "Question", "name": "How long is a session and what formats are available?", "acceptedAnswer": {"@type": "Answer", "text": "From a 30 to 60 minute assembly or activation to half-day and STEAM classroom formats, shaped to your timetable and delivered in plain language, available in more than one language."}},
-        {"@type": "Question", "name": "Does Dr WELI hold a Working With Children Check?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, a current NSW Working With Children Check and ACT Working with Vulnerable People (WWVP) registration, so we are cleared for schools across New South Wales and the ACT."}},
+        {"@type": "Question", "name": "Does Dr WELI hold a Working With Children Check?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, a current NSW Working With Children Check, so we are cleared for schools across New South Wales."}},
         {"@type": "Question", "name": "Is Dr WELI a qualified teacher?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Dr WELI holds a Licentiate and BSc (Honours) in Biological Sciences with a teaching focus and a teaching internship, alongside a PhD in ecology and evolution from ANU."}},
         {"@type": "Question", "name": "Do you travel to regional NSW and the ACT?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, across Greater Sydney, Canberra and the ACT, regional NSW, and further afield by arrangement."}}
       ]
@@ -105,433 +108,356 @@
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WRQ9VJ2S76"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WRQ9VJ2S76');</script>
-<link rel="stylesheet" href="/refine.css?v=20261120b">
 </head>
-
-<body class="program-page archive-page theme-school">
-
-<!-- ===== UTILITY RIBBON ===== -->
-<div class="archive-ribbon">
-  <div class="left">
-    <span><span class="pulse"></span><span class="live">Bookings open</span></span>
-    <a class="meta ribbon-link" href="/">WELI</a>
-    <a class="meta ribbon-link" href="/program/">← All programs</a>
-  </div>
-  <div class="right">
-    <span class="meta">Schools &amp; teachers</span>
-    <span class="clock" id="archiveClock">00:00:00</span>
-  </div>
-</div>
-
-<!-- ===== SITE HEADER ===== -->
-<header class="site-header program-header">
-  <a class="brand" href="/">WELI</a>
-  <button class="program-secondary-toggle" id="programMenuToggle">☰</button>
-  <div class="program-secondary-menu" id="programSecondaryMenu">
-    <a href="/enquire/" class="program-menu-enquire">Enquire</a>
-    <a href="/">Home</a>
-    <a href="/music">Music</a>
-    <a href="/academic">Academic</a>
-    <a href="/program">Speaking &amp; Workshops</a>
+<body class="program-page theme-school">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap site-head-bar">
+    <a class="brand" href="/">WELI</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/music/">Music</a>
+      <a href="/program/" aria-current="page">Speaking and workshops</a>
+      <a href="/bioacoustics/">Bioacoustics</a>
+      <a href="/media/">Press</a>
+      <a href="/academic/">Academic</a>
+      <a class="btn nav-cta" href="/enquire/">Enquire</a>
+    </nav>
+    <a class="btn head-cta" href="/enquire/">Enquire</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-  <!-- ===== TIMELINE BACKDROP - text-free ===== -->
-  <section class="archive-timeline" aria-hidden="true">
-    <article class="archive-era" data-step="1">
-      <span class="era-num">01</span>
-      <svg class="era-glyph" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1">
-        <circle cx="100" cy="100" r="40"/>
-        <path d="M100 60 L100 30"/>
-        <path d="M100 140 L100 170"/>
-        <path d="M60 100 L30 100"/>
-        <path d="M140 100 L170 100"/>
-      </svg>
-    </article>
-    <article class="archive-era" data-step="2">
-      <span class="era-num">02</span>
-      <svg class="era-glyph" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".9">
-        <path d="M30 100 Q 60 40 100 100 T 170 100"/>
-        <path d="M30 130 Q 60 70 100 130 T 170 130"/>
-      </svg>
-    </article>
-    <article class="archive-era" data-step="3">
-      <span class="era-num">03</span>
-      <svg class="era-glyph" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".9">
-        <rect x="40" y="40" width="120" height="120" stroke-dasharray="6 4"/>
-        <rect x="60" y="60" width="80" height="80"/>
-        <line x1="60" y1="100" x2="140" y2="100"/>
-        <line x1="100" y1="60" x2="100" y2="140"/>
-      </svg>
-    </article>
-    <article class="archive-era" data-step="4">
-      <span class="era-num">04</span>
-      <svg class="era-glyph" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.1">
-        <path d="M100 30 L120 80 L170 80 L130 110 L150 160 L100 130 L50 160 L70 110 L30 80 L80 80 Z"/>
-      </svg>
-    </article>
-  </section>
-
-  <!-- ===== HERO ===== -->
-  <div class="archive-hero-wrap">
-    <article class="archive-hero" id="archiveHero">
-
-      <span class="archive-tick tl"></span>
-      <span class="archive-tick tr"></span>
-      <span class="archive-tick bl"></span>
-      <span class="archive-tick br"></span>
-
-      <div class="archive-rail tl">04 / Schools</div>
-      <div class="archive-rail tr">Sector · STEAM</div>
-      <div class="archive-rail bl">Assembly → block</div>
-      <div class="archive-rail br">2026</div>
-
-      <div class="archive-hero-bg">
-        <div class="streak"></div>
-        <div class="streak s2"></div>
-        <div class="glow"></div>
+<section class="masthead">
+  <div class="wrap hero hero-text">
+    <div>
+      <p class="kicker"><a href="/program/">All programs</a> <span aria-hidden="true">/</span> Schools and teachers</p>
+      <h1>School incursions where science becomes story, sound and movement.</h1>
+      <p class="lede">STEAM as <em>a session where students sing, move and make to learn the science</em> kids actually remember.</p>
+      <ul class="chips" aria-label="Formats">
+        <li><a href="#formats">Activation</a></li>
+        <li><a href="#formats">Workshop</a></li>
+        <li><a href="#formats">Teacher professional development (PD)</a></li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="/enquire/">Bring this to your school</a>
       </div>
-
-      <div class="archive-hero-content">
-        <div class="archive-hero-title-block">
-          <div class="archive-hero-cat">
-            <span class="num">03</span>
-            <span class="rule"></span>
-            <span>Audience</span>
-          </div>
-          <h1 class="archive-hero-title archive-title-reveal">
-            <span>Schools</span>
-          </h1>
-          <p class="archive-hero-sub">School incursions where science becomes story, sound and movement, STEAM as <em>a session where students sing, move and make to learn the science</em> kids actually remember.</p>
-          <p class="archive-hero-academic">Evolutionary ecologist (PhD, ANU) · AAAS <em>Dance Your PhD</em> Overall Winner 2024 · <img src="/wwh-brand/wildwoohoo-logo-512.png" class="wwh-mark" alt="WildWooHoo" style="width:1em;height:1em;display:inline-block;vertical-align:-.16em;margin-right:.18em;flex:none">WildWooHoo studio</p>
-          <div class="archive-hero-formats">
-            <a class="archive-hero-format-chip" href="#formats"><span class="dot"></span><span>Activation</span></a>
-            <a class="archive-hero-format-chip" href="#formats"><span class="dot"></span><span>Workshop</span></a>
-            <a class="archive-hero-format-chip" href="#formats"><span class="dot"></span><span>Teacher professional development (PD)</span></a>
-          </div>
-          <a class="archive-hero-cta" href="/enquire/">
-            <span>Bring this to your school</span>
-            <svg viewBox="0 0 30 12" fill="none" stroke="currentColor" stroke-width="1.4">
-              <line x1="0" y1="6" x2="28" y2="6"/>
-              <polyline points="22,1 28,6 22,11"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <!-- ===== AS FEATURED IN (verified press) ===== -->
-  <div class="press-strip" style="max-width:1280px;margin:22px auto 0;padding:0 clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;font-size:12px;letter-spacing:.03em;line-height:1.4;">
-    <span style="text-transform:uppercase;letter-spacing:.16em;font-weight:700;opacity:.55;">As featured in</span>
-    <a href="https://www.science.org/content/article/kangaroo-research-wins-dance-phd-contest" target="_blank" rel="noopener" style="font-weight:600;">Science / AAAS</a>
-    <a href="https://www.npr.org/2024/03/05/1235911164/kangaroo-time-wins-the-annual-dance-your-phd-contest-in-australia" target="_blank" rel="noopener" style="font-weight:600;">NPR</a>
-    <a href="https://www.theguardian.com/science/2024/feb/27/kangaroo-time-anu-scientist-global-science-prize-aaas-dance-your-phd-competition" target="_blank" rel="noopener" style="font-weight:600;">The Guardian</a>
-    <a href="https://www.smithsonianmag.com/smart-news/watch-this-years-dance-your-phd-contest-winner-a-musical-celebration-of-kangaroo-behavior-180983865/" target="_blank" rel="noopener" style="font-weight:600;">Smithsonian</a>
-    <a href="https://www.abc.net.au/news/2024-02-28/act-weli-anu-academic-dance-your-phd-kangaroo-time-socialisation/103519188" target="_blank" rel="noopener" style="font-weight:600;">ABC</a>
-  </div>
-
-  <!-- ===== DECISION DOSSIER ===== -->
-  <section class="archive-dossier" id="decision">
-    <div class="archive-dossier-grid">
-
-      <div class="archive-dossier-cell">
-        <div class="label">Who it's for</div>
-        <ul>
-          <li>Science &amp; STEAM teachers</li>
-          <li>Arts and music coordinators</li>
-          <li>Wellbeing &amp; engagement teams</li>
-        </ul>
-      </div>
-
-      <div class="archive-dossier-cell">
-        <div class="label">What kids take away</div>
-        <ul>
-          <li>Wonder at the natural world</li>
-          <li>Feel science as creative practice</li>
-          <li>Confidence to tell a story back</li>
-        </ul>
-      </div>
-
-      <div class="archive-dossier-cell">
-        <div class="label">Formats</div>
-        <ul>
-          <li>Assembly activation</li>
-          <li>Year-level workshop blocks</li>
-          <li>Teacher PD (Falling Walls 2025 shortlist)</li>
-        </ul>
-      </div>
-
-      <div class="archive-dossier-cell cta-cell">
-        <div>
-          <div class="label">Quick request</div>
-          <p>Share year levels, student numbers, and what you want kids to feel. I'll come back with a session plan.</p>
-        </div>
-        <a class="btn-cta" href="/enquire/">Get a school plan →</a>
-      </div>
-
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== FORMATS ===== -->
-  <section class="archive-section" id="formats">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Program<br/>Options</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">Activation · Workshop · Teacher PD</span>
-        <p class="archive-section-update">Three ways in. One STEAM science-art logic: collective activation → embodied science → creative making → uplifting close.</p>
+<section class="proof three" aria-label="Record">
+  <div class="wrap">
+    <ul>
+      <li><strong>Evolutionary ecologist</strong> PhD, ANU</li>
+      <li><strong>AAAS Dance Your PhD</strong> Overall Winner 2024</li>
+      <li><strong><img src="/wwh-brand/wildwoohoo-logo-512.png" class="wwh-mark" alt="" width="20" height="20" loading="lazy" decoding="async">WildWooHoo studio</strong></li>
+    </ul>
+    <p class="press"><span>As featured in</span>
+      <a href="https://www.science.org/content/article/kangaroo-research-wins-dance-phd-contest" target="_blank" rel="noopener">Science / AAAS</a>
+      <a href="https://www.npr.org/2024/03/05/1235911164/kangaroo-time-wins-the-annual-dance-your-phd-contest-in-australia" target="_blank" rel="noopener">NPR</a>
+      <a href="https://www.theguardian.com/science/2024/feb/27/kangaroo-time-anu-scientist-global-science-prize-aaas-dance-your-phd-competition" target="_blank" rel="noopener">The Guardian</a>
+      <a href="https://www.smithsonianmag.com/smart-news/watch-this-years-dance-your-phd-contest-winner-a-musical-celebration-of-kangaroo-behavior-180983865/" target="_blank" rel="noopener">Smithsonian</a>
+      <a href="https://www.abc.net.au/news/2024-02-28/act-weli-anu-academic-dance-your-phd-kangaroo-time-socialisation/103519188" target="_blank" rel="noopener">ABC</a>
+    </p>
+  </div>
+</section>
+
+<section class="section" id="decision" aria-labelledby="decision-h">
+  <div class="wrap">
+    <h2 class="sr-only" id="decision-h">At a glance</h2>
+    <div class="brief-grid">
+      <div class="card">
+        <h3>Who it's for</h3>
+        <ul>
+  <li>Science and STEAM teachers</li>
+  <li>Arts and music coordinators</li>
+  <li>Wellbeing and engagement teams</li>
+</ul>
       </div>
-    </header>
+      <div class="card">
+        <h3>What kids take away</h3>
+        <ul>
+  <li>Wonder at the natural world</li>
+  <li>Feel science as creative practice</li>
+  <li>Confidence to tell a story back</li>
+</ul>
+      </div>
+      <div class="card">
+        <h3>Formats</h3>
+        <ul>
+  <li>Assembly activation</li>
+  <li>Year-level workshop blocks</li>
+  <li>Teacher PD (Falling Walls 2025 shortlist)</li>
+</ul>
+      </div>
+      <div class="card brief-cta">
+        <h3>Quick request</h3>
+        <p>Share year levels, student numbers, and what you want kids to feel. I'll come back with a session plan.</p>
+        <a class="btn" href="/enquire/">Get a school plan</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <div class="archive-formats">
-      <article class="archive-format">
-        <div class="num">F.01</div>
+<section class="section deep" id="formats" aria-labelledby="formats-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="formats-h">Program options.</h2>
+      <p>Three ways in. One STEAM science-art logic: collective activation &rarr; embodied science &rarr; creative making &rarr; uplifting close.</p>
+    </div>
+    <div class="cards three">
+      <article class="card">
         <h3>Student activation</h3>
         <ul>
-          <li>High-energy science-meets-music sessions</li>
-          <li>Perfect for assemblies &amp; whole-school events</li>
-          <li>Fast engagement across mixed year levels</li>
-        </ul>
+  <li>High-energy science-meets-music sessions</li>
+  <li>Perfect for assemblies and whole-school events</li>
+  <li>Fast engagement across mixed year levels</li>
+</ul>
       </article>
-      <article class="archive-format">
-        <div class="num">F.02</div>
+      <article class="card">
         <h3>STEAM workshop</h3>
         <ul>
-          <li>Hands-on, embodied science-art making</li>
-          <li>Animal behaviour, ecology, scientific method</li>
-          <li>Active and classroom-ready</li>
-        </ul>
+  <li>Hands-on, embodied science-art making</li>
+  <li>Animal behaviour, ecology, scientific method</li>
+  <li>Active and classroom-ready</li>
+</ul>
       </article>
-      <article class="archive-format">
-        <div class="num">F.03</div>
+      <article class="card">
         <h3>Teacher PD</h3>
         <ul>
-          <li><em>Transforming Science Into Compelling Art</em></li>
-          <li>Falling Walls Engage 2025, Top 30 worldwide</li>
-          <li>Practical tools teachers can run on Monday</li>
-        </ul>
+  <li><em>Transforming Science Into Compelling Art</em></li>
+  <li>Falling Walls Engage 2025, one of 30 shortlisted worldwide</li>
+  <li>Practical tools teachers can run on Monday</li>
+</ul>
       </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== MAIN STUDENT OFFER ===== -->
-  <section class="archive-section" id="kangaroo-time-kids">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Main<br/>offer</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">For students · Primary &amp; lower-secondary</span>
-        <p class="archive-section-update">The flagship Kangaroo Time work, re-staged for school audiences. Built on the AAAS Dance Your PhD Overall Winner 2024.</p>
-      </div>
-    </header>
-
-    <div class="archive-themes-grid" style="grid-template-columns: 1fr;">
-      <article class="archive-theme-card" style="border-color: var(--signal, #c0392b);">
-        <div class="num">T.01 / Featured</div>
-        <h3>Kangaroo Time Kids, workshop &amp; presentation</h3>
-        <p>A live session where students sing, move and make to learn the science, where kids meet kangaroos through music, dance, and embodied movement, and meet the <em>scientific method</em> at the same time. They watch how a behavioural scientist observes, asks a question, designs a way to find out, and reports back. Then they try a version themselves. The session brings the Kangaroo Time approach into the school hall.</p>
-        <p style="margin-top:14px"><strong style="font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--signal,#c0392b);">What students do</strong></p>
-        <p style="margin-top:0">Watch · move with the music · learn the science behind kangaroo behaviour · try a mini-observation · perform back a short piece. Adaptable from a 45-min assembly to a half-day workshop block.</p>
-        <p style="margin-top:10px"><a href="/enquire/?topic=Kangaroo%20Time%20Kids">Book Kangaroo Time Kids →</a></p>
-      </article>
+<section class="section" id="kangaroo-time-kids" aria-labelledby="kangaroo-time-kids-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="kangaroo-time-kids-h">Main offer.</h2>
+      <p>The flagship Kangaroo Time work, re-staged for school audiences. Built on the AAAS Dance Your PhD Overall Winner 2024.</p>
     </div>
-  </section>
-
-  <!-- ===== HOW IT WORKS ===== -->
-  <section class="archive-section" id="method">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">How it<br/>works</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">One method · Five steps</span>
-        <p class="archive-section-update">Music, dance and story are the formats. What a school books is the method underneath: science turned into a creative experience students take part in.</p>
+    <article class="card feature">
+      <p class="kicker">For students: primary and lower-secondary</p>
+      <h3>Kangaroo Time Kids, workshop and presentation</h3>
+      <div class="feature-cols">
+        <div>
+          <p>A live session where students sing, move and make to learn the science. Kids meet kangaroos through music, dance, and embodied movement, and meet the <em>scientific method</em> at the same time. They watch how a behavioural scientist observes, asks a question, designs a way to find out, and reports back. Then they try a version themselves. The session brings the Kangaroo Time approach into the school hall.</p>
+          <p><a class="btn-quiet" href="/enquire/?topic=Kangaroo%20Time%20Kids">Book Kangaroo Time Kids</a></p>
+        </div>
+        <div>
+          <h4>What students do</h4>
+          <ol class="steps">
+            <li>Watch.</li>
+            <li>Move with the music.</li>
+            <li>Learn the science behind kangaroo behaviour.</li>
+            <li>Try a mini-observation.</li>
+            <li>Perform back a short piece.</li>
+          </ol>
+          <p>Adaptable from a 45-minute assembly to a half-day workshop block.</p>
+        </div>
       </div>
-    </header>
+    </article>
+  </div>
+</section>
 
-    <div class="archive-themes-grid" style="grid-template-columns: 1fr;">
-      <article class="archive-theme-card">
-        <div class="num">M.01 / Five steps</div>
-        <p><strong>Start with a real idea:</strong> a true piece of science, not a fact to memorise. <strong>Find the human angle:</strong> students remember what they feel, not what they are told. <strong>Translate it:</strong> the idea carries into music, dance and performance, often through a kangaroo, a rhythm or a story from another world. <strong>Bring people in:</strong> students make something with it, a verse, a move, a mini-observation, and take part instead of just watching. <strong>Leave one clear thing:</strong> the close lands one idea students keep, and the confidence to tell it back.</p>
-      </article>
+<section class="section deep" id="method" aria-labelledby="method-h">
+  <div class="wrap">
+    <div class="row">
+      <h2 class="row-title" id="method-h">How it works.</h2>
+      <div class="row-body">
+        <p>Music, dance and story are the formats. What a school books is the method underneath: science turned into a creative experience students take part in.</p>
+        <ol class="steps">
+          <li><strong>Start with a real idea.</strong> A true piece of science, not a fact to memorise.</li>
+          <li><strong>Find the human angle.</strong> Students remember what they feel, not what they are told.</li>
+          <li><strong>Translate it.</strong> The idea carries into music, dance and performance, often through a kangaroo, a rhythm or a story from another world.</li>
+          <li><strong>Bring people in.</strong> Students make something with it (a verse, a move, a mini-observation) and take part instead of just watching.</li>
+          <li><strong>Leave one clear thing.</strong> The close lands one idea students keep, and the confidence to tell it back.</li>
+        </ol>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== STEAM ALTERNATIVES ===== -->
-  <section class="archive-section" id="alternatives">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">STEAM<br/>alternatives</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">For students · Three additional workshop formats</span>
-        <p class="archive-section-update">Three more science-art moments for students, each anchored in a real creative practice, alongside Kangaroo Time Kids.</p>
-      </div>
-    </header>
-
-    <div class="archive-themes-grid">
-      <article class="archive-theme-card">
-        <div class="num">T.02</div>
+<section class="section" id="alternatives" aria-labelledby="alternatives-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="alternatives-h">STEAM alternatives.</h2>
+      <p>Three more science-art moments for students, each anchored in a real creative practice, alongside Kangaroo Time Kids.</p>
+    </div>
+    <div class="cards three">
+      <article class="card">
         <h3>STEAM Karaoke</h3>
-        <p>A whole-class karaoke project where students rewrite the lyrics of a song they already love into a science story, animals, ecosystems, behaviour, anything we can sing about. Then they perform it. Loud, silly, and weirdly memorable.</p>
+        <p>A whole-class karaoke project where students rewrite the lyrics of a song they already love into a science story: animals, ecosystems, behaviour, anything we can sing about. Then they perform it. Loud, silly, and weirdly memorable.</p>
       </article>
-      <article class="archive-theme-card">
-        <div class="num">T.03</div>
+      <article class="card">
         <h3>STEAM Parody</h3>
-        <p>A guided workshop in turning a real piece of science into a parody video, pop song, ad, news segment, TikTok format. Students learn the science by having to translate it. They leave with a finished short piece.</p>
+        <p>A guided workshop in turning a real piece of science into a parody: a video, pop song, ad, news segment or TikTok format. Students learn the science by having to translate it. They leave with a finished short piece.</p>
       </article>
-      <article class="archive-theme-card">
-        <div class="num">T.04</div>
+      <article class="card">
         <h3>Choreographing Science</h3>
-        <p>Movement-based workshop where a group of students choose a scientific concept, an animal behaviour, a cycle, an ecosystem interaction, and build a short dance piece that <em>shows</em> it. The closest cousin to the Kangaroo Time Kids method.</p>
+        <p>Movement-based workshop where a group of students choose a scientific concept (an animal behaviour, a cycle, an ecosystem interaction) and build a short dance piece that <em>shows</em> it. The closest cousin to the Kangaroo Time Kids method.</p>
       </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== TEACHER PD FEATURE ===== -->
-  <section class="archive-section" id="teacher-pd">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Teacher<br/>PD</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">Falling Walls Engage 2025, Top 30 worldwide</span>
-        <p class="archive-section-update">The teacher-facing workshop drawn from the same practice that made <em>Kangaroo Time</em> travel.</p>
-      </div>
-    </header>
-
-    <div class="archive-themes-grid" style="grid-template-columns: 1fr;">
-      <article class="archive-theme-card" style="border-color: var(--signal, #c0392b);">
-        <div class="num">PD.01 / Featured</div>
-        <h3><em>Transforming Science Into Compelling Art</em></h3>
-        <p>A practical professional development workshop for teachers who want to translate science into work students actually <em>feel</em>, songs, performance, movement, video, story. Shortlisted in the Top 30 worldwide for Falling Walls Engage 2025, the global prize for transforming science into compelling public communication.</p>
-        <p style="margin-top:14px"><strong style="font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--signal,#c0392b);">What teachers leave with</strong></p>
-        <p style="margin-top:0">A repeatable method, a folder of facilitation prompts, three classroom-ready entry points (karaoke / parody / choreographing science), and the confidence to run a session where students sing, move and make to learn the science without needing to be the artist in the room.</p>
-        <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:14px;">
-          <a class="archive-hero-cta" href="https://weli.my.canva.site/scienceforthepeople" target="_blank" rel="noopener">
-            <span>View the workshop deck</span>
-            <svg viewBox="0 0 30 12" fill="none" stroke="currentColor" stroke-width="1.4">
-              <line x1="0" y1="6" x2="28" y2="6"/>
-              <polyline points="22,1 28,6 22,11"/>
-            </svg>
-          </a>
-          <a class="archive-hero-cta" style="background:transparent;color:inherit;border:1px solid currentColor;" href="/enquire/?topic=Teacher%20PD%20%E2%80%94%20Transforming%20Science%20Into%20Compelling%20Art">
-            <span>Book PD for your school</span>
-            <svg viewBox="0 0 30 12" fill="none" stroke="currentColor" stroke-width="1.4">
-              <line x1="0" y1="6" x2="28" y2="6"/>
-              <polyline points="22,1 28,6 22,11"/>
-            </svg>
-          </a>
+<section class="section deep" id="teacher-pd" aria-labelledby="teacher-pd-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="teacher-pd-h">Teacher PD.</h2>
+      <p>The teacher-facing workshop drawn from the same practice that made <em>Kangaroo Time</em> travel.</p>
+    </div>
+    <article class="card feature">
+      <h3><em>Transforming Science Into Compelling Art</em></h3>
+      <div class="feature-cols">
+        <div>
+          <p>A practical professional development workshop for teachers who want to translate science into work students actually <em>feel</em>: songs, performance, movement, video, story. One of 30 shortlisted worldwide for Falling Walls Engage 2025, the global prize for transforming science into compelling public communication.</p>
+          <div class="actions">
+            <a class="btn" href="https://weli.my.canva.site/scienceforthepeople" target="_blank" rel="noopener">View the workshop deck</a>
+            <a class="btn-line" href="/enquire/?topic=Teacher%20PD%20%E2%80%94%20Transforming%20Science%20Into%20Compelling%20Art">Book PD for your school</a>
+          </div>
         </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===== OUTCOMES ===== -->
-  <section class="archive-section" id="outcomes">
-    <div class="archive-outcomes">
-      <h3 class="archive-outcomes-title">What this<br/>delivers</h3>
-      <ul class="archive-outcomes-list">
-        <li>Kids feel close to the natural world, kangaroos, behaviour, ecology, through music and movement</li>
-        <li>A session where students sing, move and make to learn the science, one they remember and want to talk about</li>
-        <li>An entry point into scientific method that doesn't feel like a lesson</li>
-        <li>Teachers leave with practical tools they can re-run themselves</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ===== PROOF ===== -->
-  <section class="archive-section" id="proof">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Proof<br/>in action</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">Field record, classrooms &amp; assemblies</span>
-        <p class="archive-section-update">Kangaroo Time material adapted for school audiences and STEAM goals. <strong>Top 30 shortlist, Falling Walls Engage 2025</strong> for transforming science into compelling public communication.</p>
-      </div>
-    </header>
-
-    <div class="archive-proof">
-      <p class="archive-proof-cue">Transmissions, student &amp; teacher</p>
-
-      <div class="archive-proof-item">
-        <div class="archive-proof-frame">
-          <span class="archive-tick tl"></span><span class="archive-tick tr"></span>
-          <span class="archive-tick bl"></span><span class="archive-tick br"></span>
-          <iframe src="https://www.youtube.com/embed/ZUZkLnTioLQ" title="Kangaroo Time Kids" allowfullscreen></iframe>
+        <div>
+          <h4>What teachers leave with</h4>
+          <ul>
+            <li>A repeatable method</li>
+            <li>A folder of facilitation prompts</li>
+            <li>Three classroom-ready entry points (karaoke, parody, choreographing science)</li>
+            <li>The confidence to run a session where students sing, move and make to learn the science, without needing to be the artist in the room</li>
+          </ul>
         </div>
-        <p class="archive-proof-caption">// Kids-facing Kangaroo Time, school context</p>
       </div>
+    </article>
+  </div>
+</section>
 
-      <div class="archive-proof-item">
-        <div class="archive-proof-frame">
-          <span class="archive-tick tl"></span><span class="archive-tick tr"></span>
-          <span class="archive-tick bl"></span><span class="archive-tick br"></span>
-          <iframe src="https://www.youtube.com/embed/RoSYO3fApEc" title="Flagship adaptable" allowfullscreen></iframe>
-        </div>
-        <p class="archive-proof-caption">// Flagship format, adaptable for class &amp; school events</p>
+<section class="section" id="outcomes" aria-labelledby="outcomes-h">
+  <div class="wrap">
+    <div class="row">
+      <h2 class="row-title" id="outcomes-h">What this delivers.</h2>
+      <div class="row-body">
+        <ul>
+  <li>Kids feel close to the natural world (kangaroos, behaviour, ecology) through music and movement</li>
+  <li>A session where students sing, move and make to learn the science, one they remember and want to talk about</li>
+  <li>An entry point into scientific method that doesn't feel like a lesson</li>
+  <li>Teachers leave with practical tools they can re-run themselves</li>
+</ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== FAQ (for AEO + teacher/coordinator buyers) ===== -->
-  <section class="archive-section" id="faq">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Incursion<br/>FAQ</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">For teachers &amp; school coordinators</span>
-        <p class="archive-section-update">The questions schools ask most.</p>
-      </div>
-    </header>
-    <div class="archive-faq" style="max-width:760px;display:flex;flex-direction:column;gap:10px;">
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">What is a school incursion?</summary>
-        <p style="margin:10px 0 0;">An incursion is an in-school program. Dr WELI comes to your school and runs <em>Kangaroo Time Kids</em>, turning animal-behaviour science into music, dance and embodied learning, so students take part with their bodies and meet the research through play.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">What year levels is it for?</summary>
-        <p style="margin:10px 0 0;">Primary and lower-secondary students. Formats run from whole-school assemblies to STEAM classroom sessions and festival keynotes.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">How long is a session, and what formats are available?</summary>
-        <p style="margin:10px 0 0;">From a 30 to 60 minute assembly or activation to half-day and STEAM classroom formats, shaped to your timetable and delivered in plain language, available in more than one language.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Does Dr WELI hold a Working With Children Check?</summary>
-        <p style="margin:10px 0 0;">Yes, a current NSW Working With Children Check and ACT Working with Vulnerable People (WWVP) registration, so we are cleared for schools across New South Wales and the ACT.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Is Dr WELI a qualified teacher?</summary>
-        <p style="margin:10px 0 0;">Yes. Dr WELI holds a Licentiate and BSc (Honours) in Biological Sciences with a teaching focus and a teaching internship, alongside a PhD in ecology and evolution from ANU.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Do you travel across Greater Sydney, Canberra and regional NSW?</summary>
-        <p style="margin:10px 0 0;">Yes. Greater Sydney, Canberra and the ACT, and across Australia by arrangement.</p>
-      </details>
+<section class="section deep" id="proof" aria-labelledby="proof-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="proof-h">Proof in action.</h2>
+      <p>Kangaroo Time material adapted for school audiences and STEAM goals. <strong>One of 30 shortlisted worldwide for Falling Walls Engage 2025</strong>, for transforming science into compelling public communication.</p>
     </div>
-  </section>
+    <div class="vgrid">
+      <figure class="media-fig">
+        <div class="video-frame"><iframe src="https://www.youtube.com/embed/ZUZkLnTioLQ" title="Kangaroo Time Kids" loading="lazy" allowfullscreen></iframe></div>
+        <figcaption>Kids-facing Kangaroo Time, school context</figcaption>
+      </figure>
+      <figure class="media-fig">
+        <div class="video-frame"><iframe src="https://www.youtube.com/embed/RoSYO3fApEc" title="Flagship adaptable" loading="lazy" allowfullscreen></iframe></div>
+        <figcaption>Flagship format, adaptable for class and school events</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
-  <!-- ===== BOOK CTA ===== -->
-  <section class="archive-book" id="book">
-    <div class="archive-book-inner">
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="row">
       <div>
-        <div class="archive-book-stamp">Plan the term</div>
-        <h2>Ready to bring this to your students?</h2>
-        <p>Send year levels, student numbers, and session goals to scope a fit.</p>
+        <h2 class="row-title" id="faq-h">Incursion FAQ.</h2>
+        <p class="row-note">The questions schools ask most.</p>
       </div>
-      <a class="archive-hero-cta" href="/enquire/">
-        <span>Enquire now</span>
-        <svg viewBox="0 0 30 12" fill="none" stroke="currentColor" stroke-width="1.4">
-          <line x1="0" y1="6" x2="28" y2="6"/>
-          <polyline points="22,1 28,6 22,11"/>
-        </svg>
-      </a>
+      <div class="row-body">
+        <div class="faq">
+          <details>
+            <summary>What is a school incursion?</summary>
+            <p>An incursion is an in-school program. Dr WELI comes to your school and runs <em>Kangaroo Time Kids</em>, turning animal-behaviour science into music, dance and embodied learning, so students take part with their bodies and meet the research through play.</p>
+          </details>
+          <details>
+            <summary>What year levels is it for?</summary>
+            <p>Primary and lower-secondary students. Formats run from whole-school assemblies to STEAM classroom sessions and festival keynotes.</p>
+          </details>
+          <details>
+            <summary>How long is a session, and what formats are available?</summary>
+            <p>From a 30 to 60 minute assembly or activation to half-day and STEAM classroom formats, shaped to your timetable and delivered in plain language, available in more than one language.</p>
+          </details>
+          <details>
+            <summary>Does Dr WELI hold a Working With Children Check?</summary>
+            <p>Yes, a current NSW Working With Children Check, so we are cleared for schools across New South Wales.</p>
+          </details>
+          <details>
+            <summary>Is Dr WELI a qualified teacher?</summary>
+            <p>Yes. Dr WELI holds a Licentiate and BSc (Honours) in Biological Sciences with a teaching focus and a teaching internship, alongside a PhD in ecology and evolution from ANU.</p>
+          </details>
+          <details>
+            <summary>Do you travel across Greater Sydney, Canberra and regional NSW?</summary>
+            <p>Yes. Greater Sydney, Canberra and the ACT, and across Australia by arrangement.</p>
+          </details>
+        </div>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-<!-- ===== LEGAL FOOTER ===== -->
-<footer class="site-legal-footer" style="max-width:1280px;margin:56px auto 0;padding:20px 28px 28px;border-top:1px solid rgba(127,127,127,.18);font-size:12px;color:rgba(127,127,127,.85);text-align:center;letter-spacing:.04em;font-family:'Inter',system-ui,-apple-system,sans-serif;">
-  WildWooHoo · ABN 61 239 662 726
-</footer>
+<section class="band" id="book" aria-labelledby="book-h">
+  <div class="wrap band-inner">
+    <div>
+      <h2 id="book-h">Ready to bring this to your students?</h2>
+      <p>Send year levels, student numbers, and session goals to scope a fit.</p>
+    </div>
+    <a class="btn" href="/enquire/">Enquire now</a>
+  </div>
+</section>
 
 </main>
 
-<script src="/program/program.js"></script>
-<script src="/program/program-archive.js?v=20261120c"></script>
-
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-name">Dr WELI</div>
+        <p>Scientist and sci pop artist. Based in Sydney, working in Canberra and Australia-wide. Founder of <a href="https://wildwoohoo.com/">WildWooHoo</a>.</p>
+      </div>
+      <div class="foot-menus">
+        <div>
+          <p class="foot-h">Speaking and workshops</p>
+          <a href="/program/corporate/">Corporate</a>
+          <a href="/program/universities/">Universities</a>
+          <a href="/program/schools/">Schools</a>
+          <a href="/program/science-art/">Science &times; Art</a>
+        </div>
+        <div>
+          <p class="foot-h">Work</p>
+          <a href="/music/">Music</a>
+          <a href="/bioacoustics/">Bioacoustics project</a>
+          <a href="/media/">Press</a>
+          <a href="/press/">Press kit</a>
+          <a href="/academic/">Academic</a>
+        </div>
+        <div>
+          <p class="foot-h">Contact</p>
+          <a href="/enquire/">Enquire</a>
+          <a href="mailto:bookings@drweli.com">bookings@drweli.com</a>
+          <a href="https://wildwoohoo.com/">wildwoohoo.com</a>
+          <a href="/">Home</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>WildWooHoo &middot; ABN 61 239 662 726</span></div>
+  </div>
+</footer>
+<script src="/assets/js/light.js?v=20261214a" defer></script>
 </body>
 </html>

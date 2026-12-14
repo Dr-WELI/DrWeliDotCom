@@ -5,186 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WELI, sci pop artist: book live sets, Sydney and Canberra</title>
   <meta name="description" content="Book WELI, a Brazilian-born artist in Sydney and Canberra, for danceable live sets. He makes sci pop, pop songs that carry science, in Portuguese and English.">
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/music-app.css">
-  <link rel="stylesheet" href="/site-archive.css?v=20260731">
-  <style>
-    /* === Music page polish overrides ============================== */
-
-    /* Press accolades strip under the chips */
-    .music-press-strip{
-      display:flex; flex-wrap:wrap; gap:6px;
-      margin-top:18px;
-      padding-top:18px;
-      border-top:1px solid rgba(255,255,255,.08);
-    }
-    .music-press-item{
-      display:inline-flex; align-items:center; gap:6px;
-      padding:5px 10px;
-      font-family:ui-monospace, "JetBrains Mono", Menlo, monospace;
-      font-size:9.5px;
-      letter-spacing:.18em;
-      text-transform:uppercase;
-      color:rgba(244,247,251,.72);
-      border:1px solid rgba(255,255,255,.10);
-      background:rgba(255,255,255,.02);
-    }
-    .music-press-item strong{ color:#ffaa9c; font-weight:800; letter-spacing:.18em; }
-
-    /* WildWooHoo cleaner list */
-    .music-about-lines{
-      list-style:none;
-      padding:0;
-      margin:18px 0 0;
-      display:grid;
-      gap:0;
-      border-top:1px solid rgba(255,255,255,.10);
-    }
-    .music-about-lines li{
-      padding:11px 0 11px 22px;
-      border-bottom:1px solid rgba(255,255,255,.08);
-      color:rgba(244,247,251,.85);
-      font-size:.95rem;
-      line-height:1.4;
-      position:relative;
-    }
-    .music-about-lines li::before{
-      content:"→";
-      position:absolute; left:0; top:11px;
-      color:#ffaa9c;
-      font-weight:700;
-    }
-    .music-wild-feature{
-      padding:24px !important;
-      gap:24px !important;
-    }
-    .music-wild-copy h3{
-      font-size:clamp(2.2rem, 4vw, 3.4rem) !important;
-      letter-spacing:-.05em !important;
-    }
-    .music-wild-copy .music-kicker{ margin-bottom:8px; }
-
-    /* === Closing bookings band (replaces old music-bookings-cta) === */
-    .music-bookings-band{
-      margin:36px 0 0;
-      padding:clamp(40px, 5vw, 64px) clamp(20px, 4vw, 48px);
-      background:linear-gradient(135deg, rgba(158,58,67,.16) 0%, rgba(74,95,138,.12) 100%), rgba(8,8,8,.55);
-      border:1px solid rgba(255,255,255,.10);
-      border-radius:0;
-      position:relative;
-      overflow:hidden;
-    }
-    .music-bookings-band-inner{
-      display:grid;
-      grid-template-columns:2fr 1fr;
-      gap:32px;
-      align-items:end;
-      max-width:1280px;
-      margin:0 auto;
-    }
-    .music-bookings-stamp{
-      font-family:ui-monospace, "JetBrains Mono", Menlo, monospace;
-      font-size:11px;
-      letter-spacing:.26em;
-      text-transform:uppercase;
-      color:#ffaa9c;
-      font-weight:700;
-      margin:0 0 14px;
-    }
-    .music-bookings-band h2{
-      margin:0 0 12px;
-      font-size:clamp(28px, 4vw, 48px);
-      line-height:1;
-      letter-spacing:-.04em;
-      color:#fff;
-      max-width:22ch;
-      font-weight:800;
-    }
-    .music-bookings-band p{
-      margin:0;
-      font-family:"Instrument Serif", Georgia, serif;
-      font-style:italic;
-      font-size:17px;
-      color:rgba(244,247,251,.78);
-      max-width:50ch;
-      line-height:1.45;
-    }
-    .music-bookings-cta-btn{
-      display:inline-flex; align-items:center; gap:14px;
-      padding:16px 28px;
-      border:1px solid rgba(255,255,255,.85);
-      font-family:"Instrument Sans", Inter, system-ui, sans-serif;
-      font-size:11px;
-      font-weight:700;
-      letter-spacing:.26em;
-      text-transform:uppercase;
-      color:#fff;
-      text-decoration:none;
-      position:relative;
-      overflow:hidden;
-      transition:color 320ms ease;
-      align-self:end;
-      justify-self:end;
-      background:transparent;
-    }
-    .music-bookings-cta-btn::before{
-      content:"";
-      position:absolute; inset:0;
-      background:#fff;
-      transform:translateY(101%);
-      transition:transform 360ms cubic-bezier(.7,.05,.2,1);
-      z-index:0;
-    }
-    .music-bookings-cta-btn:hover{ color:#0a0a0a; }
-    .music-bookings-cta-btn:hover::before{ transform:translateY(0); }
-    .music-bookings-cta-btn span,
-    .music-bookings-cta-btn svg{ position:relative; z-index:1; }
-    .music-bookings-cta-btn svg{ width:26px; height:12px; }
-
-    @media (max-width:760px){
-      .music-bookings-band-inner{ grid-template-columns:1fr; gap:18px; }
-      .music-bookings-cta-btn{ justify-self:start; }
-    }
-
-    /* === Footer band (sits flush after bookings band) ============= */
-    .music-footer{
-      margin:0 !important;
-      padding:24px clamp(20px, 4vw, 48px) !important;
-      border-top:1px solid rgba(255,255,255,.08);
-      background:rgba(8,8,8,.45);
-    }
-    .music-footer-inner{
-      max-width:1280px; margin:0 auto;
-      display:flex; justify-content:space-between; align-items:center;
-      flex-wrap:wrap; gap:16px;
-    }
-    .music-footer-meta{
-      font-family:ui-monospace, "JetBrains Mono", Menlo, monospace;
-      font-size:11px;
-      letter-spacing:.18em;
-      text-transform:uppercase;
-      color:rgba(244,247,251,.55);
-    }
-    .music-footer-nav{
-      display:flex; flex-wrap:wrap; gap:18px;
-    }
-    .music-footer-nav a{
-      font-family:ui-monospace, "JetBrains Mono", Menlo, monospace;
-      font-size:11px;
-      letter-spacing:.18em;
-      text-transform:uppercase;
-      color:rgba(244,247,251,.7);
-      text-decoration:none;
-      font-weight:600;
-      transition:color .15s ease;
-    }
-    .music-footer-nav a:hover{ color:#ffaa9c; }
-
-    /* Hide platform photo-link strip on mobile, saves clutter */
-    @media (max-width: 760px){
-      .music-platform-strip{ display:none !important; }
-    }
-  </style>
+<script>document.documentElement.classList.add('js')</script>
+<meta name="theme-color" content="#F8F9FB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..112,400..650&display=swap">
+<link rel="stylesheet" href="/assets/css/light.css?v=20261214a">
+<link rel="stylesheet" href="/assets/css/light-music.css?v=20261214a">
 <!-- BEGIN: SEO-INJECT -->
 <link rel="canonical" href="https://drweli.com/music/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -192,7 +19,6 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="shortcut icon" href="/favicon.ico">
-<meta name="theme-color" content="#FFD33A">
 <meta name="author" content="Dr WELI">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -302,253 +128,264 @@
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WRQ9VJ2S76"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WRQ9VJ2S76');</script>
-<link rel="stylesheet" href="/refine.css?v=20261120b">
-<link rel="stylesheet" href="/music/music-clean.css?v=20261202a">
 </head>
 <body class="music-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap site-head-bar">
+    <a class="brand" href="/">WELI</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/music/" aria-current="page">Music</a>
+      <a href="/program/">Speaking and workshops</a>
+      <a href="/bioacoustics/">Bioacoustics</a>
+      <a href="/media/">Press</a>
+      <a href="/academic/">Academic</a>
+      <a class="btn nav-cta" href="/enquire/">Enquire</a>
+    </nav>
+    <a class="btn head-cta" href="/enquire/">Enquire</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
 
-  <!-- ===== UTILITY RIBBON ===== -->
-  <div class="site-ribbon">
-    <div class="left">
-      <span><span class="pulse"></span><span class="live">Releases</span></span>
-      <span class="meta">WELI · Music</span>
-      <span class="meta">Sydney · Brazilian-born</span>
+<main id="main">
+
+<section class="masthead">
+  <div class="wrap hero music-hero">
+    <div class="hero-copy">
+      <p class="kicker">Music</p>
+      <h1>WELI</h1>
+      <p class="lede">WELI makes sci pop: pop songs that carry science. His music has a danceable side and a soul-pop side. Sung in Portuguese and English. Based in Sydney and Canberra.</p>
+      <ul class="tags" aria-label="Genres and style tags">
+        <li>Sci pop</li>
+        <li>Danceable</li>
+        <li>Soul-pop</li>
+        <li>Afro-Brazilian percussion</li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="/enquire/">Enquire to book</a>
+        <a class="btn-quiet" href="/media/">Press kit and media</a>
+      </div>
+      <ul class="listen" aria-label="Music platforms">
+        <li><a href="https://open.spotify.com/intl-pt/artist/50lLmw55L8IEvin7efZ063?si=iRjy49huTbeixTxSkfdMuQ" target="_blank" rel="noopener noreferrer"><img src="https://www.google.com/s2/favicons?domain=spotify.com&sz=64" alt="" width="20" height="20" loading="lazy">Spotify</a></li>
+        <li><a href="https://music.apple.com/au/artist/weli/1705899792" target="_blank" rel="noopener noreferrer"><img src="https://www.google.com/s2/favicons?domain=music.apple.com&sz=64" alt="" width="20" height="20" loading="lazy">Apple Music</a></li>
+        <li><a href="https://tidal.com/browse/artist/41908782" target="_blank" rel="noopener noreferrer"><img src="https://www.google.com/s2/favicons?domain=tidal.com&sz=64" alt="" width="20" height="20" loading="lazy">TIDAL</a></li>
+        <li><a href="https://www.amazon.com/music/player/artists/B0943D6PXS/weli" target="_blank" rel="noopener noreferrer"><img src="https://www.google.com/s2/favicons?domain=amazon.com&sz=64" alt="" width="20" height="20" loading="lazy">Amazon Music</a></li>
+        <li><a href="https://www.youtube.com/@welimusician" target="_blank" rel="noopener noreferrer"><img src="https://www.google.com/s2/favicons?domain=youtube.com&sz=64" alt="" width="20" height="20" loading="lazy">YouTube</a></li>
+      </ul>
     </div>
-    <div class="right">
-      <span class="meta">Music · Sci pop</span>
-      <span class="clock" id="siteClock">00:00:00 UTC</span>
+
+    <div class="player">
+      <div class="player-top">
+        <div>
+          <p class="kicker">Listen now</p>
+          <h2 id="musicTitle"></h2>
+          <p id="musicSub"></p>
+        </div>
+        <a id="musicOpen" class="btn-line" target="_blank" rel="noopener noreferrer">Open</a>
+      </div>
+      <div class="player-frame">
+        <iframe id="musicFrame" title="WELI player" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </div>
+      <div class="music-track-grid" id="musicTrackGrid"></div>
     </div>
   </div>
+</section>
 
-  <div class="music-app">
-    <header class="music-app-header">
-      <a href="/" class="music-app-brand">WELI</a>
-      <nav class="music-app-nav" aria-label="Music navigation">
-        <a href="/music" class="active" aria-current="page">Music</a>
-        <a href="#releases">Releases</a>
-        <a href="/media">Press</a>
-        <a href="https://wildwoohoo.com" target="_blank" rel="noopener noreferrer">WildWooHoo</a>
-        <a href="/enquire/">Contact</a>
-      </nav>
-    </header>
-
-    <section class="music-hero">
-      <div class="music-panel music-hero-copy">
-        <h1>WELI</h1>
-
-        <p class="music-statement">
-          WELI makes sci pop: pop songs that carry science. His music has a danceable side and a soul-pop side. Sung in Portuguese and English. Based in Sydney and Canberra.
-        </p>
-
-        <div class="music-chip-row" aria-label="Genres and style tags">
-          <span class="music-chip">Sci pop</span>
-          <span class="music-chip">Danceable</span>
-          <span class="music-chip">Soul-pop</span>
-          <span class="music-chip">Afro-Brazilian percussion</span>
+<section class="section deep" id="releases" aria-labelledby="releases-title">
+  <div class="wrap">
+    <h2 class="block-title" id="releases-title">Releases.</h2>
+    <div class="releases">
+      <article class="release">
+        <div class="release-video">
+          <iframe
+            src="https://www.youtube.com/embed/suldaVz4L0E?rel=0"
+            title="Mesle To (Like You)"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
         </div>
-
-        <div class="music-hero-actions">
-          <a class="music-button" href="/enquire/">Enquire to book</a>
-          <a class="music-button-secondary music-inline-link" href="/media">Press kit and media</a>
+        <div class="release-copy">
+          <p class="release-meta">Music video</p>
+          <h3>Mesle To (Like You)</h3>
         </div>
-
-        <div class="music-platform-strip" aria-label="Music platforms">
-          <a class="music-platform-link" href="https://open.spotify.com/intl-pt/artist/50lLmw55L8IEvin7efZ063?si=iRjy49huTbeixTxSkfdMuQ" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
-            <img alt="Spotify" loading="lazy" src="https://www.google.com/s2/favicons?domain=spotify.com&sz=64">
-          </a>
-          <a class="music-platform-link" href="https://music.apple.com/au/artist/weli/1705899792" target="_blank" rel="noopener noreferrer" aria-label="Apple Music">
-            <img alt="Apple Music" loading="lazy" src="https://www.google.com/s2/favicons?domain=music.apple.com&sz=64">
-          </a>
-          <a class="music-platform-link" href="https://tidal.com/browse/artist/41908782" target="_blank" rel="noopener noreferrer" aria-label="TIDAL">
-            <img alt="TIDAL" loading="lazy" src="https://www.google.com/s2/favicons?domain=tidal.com&sz=64">
-          </a>
-          <a class="music-platform-link" href="https://www.amazon.com/music/player/artists/B0943D6PXS/weli" target="_blank" rel="noopener noreferrer" aria-label="Amazon Music">
-            <img alt="Amazon Music" loading="lazy" src="https://www.google.com/s2/favicons?domain=amazon.com&sz=64">
-          </a>
-          <a class="music-platform-link" href="https://www.youtube.com/@welimusician" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-            <img alt="YouTube" loading="lazy" src="https://www.google.com/s2/favicons?domain=youtube.com&sz=64">
-          </a>
+      </article>
+      <article class="release">
+        <div class="release-video">
+          <iframe
+            src="https://www.youtube.com/embed/I-PVPVHC-Fg?rel=0"
+            title="El Doctor"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
         </div>
-      </div>
-
-      <div class="music-panel music-player-panel">
-        <div class="music-player-top">
-          <div>
-            <p class="music-kicker">Listen now</p>
-            <h2 id="musicTitle"></h2>
-            <p id="musicSub"></p>
-          </div>
-          <a id="musicOpen" class="music-button music-open-link" target="_blank" rel="noopener noreferrer">Open</a>
+        <div class="release-copy">
+          <p class="release-meta">Music video</p>
+          <h3>El Doctor</h3>
         </div>
-
-        <div class="music-frame-wrap">
-          <iframe id="musicFrame" title="WELI player" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </article>
+      <article class="release">
+        <div class="release-video">
+          <iframe
+            src="https://www.youtube.com/embed/hc9lBRw4rcI?rel=0"
+            title="Shall We Let It Go?"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
         </div>
+        <div class="release-copy">
+          <p class="release-meta">Music video</p>
+          <h3>Shall We Let It Go?</h3>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-        <div class="music-track-grid" id="musicTrackGrid"></div>
+<section class="section" id="scipop" aria-labelledby="scipop-title">
+  <div class="wrap">
+    <div class="row">
+      <h2 class="row-title" id="scipop-title">Sci pop.</h2>
+      <div class="row-body">
+        <p>Sci pop is a term I coined: pop that carries science as aesthetic, theme or method. It is the focus of my music now. I make it through WildWooHoo &times; WELI.</p>
+        <p><a class="btn-quiet" href="https://wildwoohoo.com/sci-pop/" target="_blank" rel="noopener">The full idea of sci pop lives in the studio</a></p>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section class="music-section" id="releases">
-      <div class="music-section-head">
-        <h2>Releases</h2>
-        <p class="music-kicker">Mesle To (Like You) · El Doctor · Shall We Let It Go?</p>
+<section class="section deep" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <p class="kicker">The studio</p>
+        <h2 class="row-title" id="about-title">WildWooHoo</h2>
       </div>
-
-      <div class="music-release-grid">
-        <article class="music-release-card">
-          <div class="music-release-embed-wrap">
-            <iframe
-              src="https://www.youtube.com/embed/suldaVz4L0E?rel=0"
-              title="Mesle To (Like You)"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen></iframe>
-          </div>
-          <div class="music-release-copy">
-            <span class="music-release-meta">Music Video</span>
-            <h3>Mesle To (Like You)</h3>
-          </div>
-        </article>
-
-        <article class="music-release-card">
-          <div class="music-release-embed-wrap">
-            <iframe
-              src="https://www.youtube.com/embed/I-PVPVHC-Fg?rel=0"
-              title="El Doctor"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen></iframe>
-          </div>
-          <div class="music-release-copy">
-            <span class="music-release-meta">Music Video</span>
-            <h3>El Doctor</h3>
-          </div>
-        </article>
-
-        <article class="music-release-card">
-          <div class="music-release-embed-wrap">
-            <iframe
-              src="https://www.youtube.com/embed/hc9lBRw4rcI?rel=0"
-              title="Shall We Let It Go?"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen></iframe>
-          </div>
-          <div class="music-release-copy">
-            <span class="music-release-meta">Music Video</span>
-            <h3>Shall We Let It Go?</h3>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ===== SCI POP: THROUGH WELI (the two realities) ===== -->
-    <section class="music-section" id="scipop">
-      <div class="music-section-head">
-        <h2>Sci pop</h2>
-        <p class="music-kicker">A term I coined, made in the studio</p>
-      </div>
-      <div style="max-width:760px;">
-        <p style="color:rgba(244,247,251,.86);line-height:1.6;">Sci pop is a term I coined: pop that carries science as aesthetic, theme or method. It is the focus of my music now. I make it through WildWooHoo &times; WELI. <a href="https://wildwoohoo.com/sci-pop/" target="_blank" rel="noopener" style="color:#ffaa9c;border-bottom:1px solid rgba(255,170,156,.4);">The full idea of sci pop lives in the studio &rarr;</a></p>
-      </div>
-    </section>
-
-    <section class="music-section" id="about">
-      <div class="music-panel music-wild-feature">
-        <div class="music-wild-copy">
-          <p class="music-kicker">Studio · Sister practice</p>
-          <h3 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">WildWooHoo</h3>
+      <div class="row-body studio">
+        <a class="studio-mark" href="https://wildwoohoo.com" target="_blank" rel="noopener noreferrer"><img src="/assets/img/wwh-chip-mark-ink.png" alt="WildWooHoo" width="240" height="240" loading="lazy" decoding="async"></a>
+        <div>
           <p>A creative innovation studio that turns complex ideas across science and technology into creative experiences: music, film, performance and workshops. Founded by Dr WELI.</p>
-
-          <a class="music-button-secondary music-inline-link" href="https://wildwoohoo.com" target="_blank" rel="noopener noreferrer">Visit wildwoohoo.com →</a>
-        </div>
-
-        <div class="music-wild-video">
-          <a href="https://wildwoohoo.com" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:block;text-align:center;"><span style="display:inline-block;font-family:'Instrument Sans',Inter,system-ui,sans-serif;font-weight:800;font-size:clamp(2.1rem,5.5vw,3.2rem);letter-spacing:-.03em;line-height:1;background:linear-gradient(180deg,#FAFAFE 0%,#D2D2DA 52%,#9DA0A8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;">WildWooHoo</span></a>
+          <p><a class="btn-quiet" href="https://wildwoohoo.com" target="_blank" rel="noopener noreferrer">Visit wildwoohoo.com</a></p>
         </div>
       </div>
-    </section>
-
-    <!-- ===== FAQ (booking + listening, for AEO) ===== -->
-    <section class="music-section" id="faq">
-      <div class="music-section-head">
-        <h2>FAQ</h2>
-        <p class="music-kicker">Booking &amp; listening</p>
-      </div>
-      <div class="music-faq" style="max-width:760px;display:flex;flex-direction:column;gap:10px;">
-        <details style="border:1px solid rgba(255,255,255,.12);padding:14px 18px;">
-          <summary style="cursor:pointer;font-weight:700;color:#fff;">Can I book WELI for a live performance?</summary>
-          <p style="margin:10px 0 0;color:rgba(244,247,251,.82);">Yes. WELI performs original sets, features and creative collaborations across Australia, sung in Portuguese and English, based in Sydney and Canberra. <a href="/enquire/" style="color:#ffaa9c;">Enquire about a date</a>.</p>
-        </details>
-        <details style="border:1px solid rgba(255,255,255,.12);padding:14px 18px;">
-          <summary style="cursor:pointer;font-weight:700;color:#fff;">What kind of music does WELI perform?</summary>
-          <p style="margin:10px 0 0;color:rgba(244,247,251,.82);">WELI's music now focuses on sci pop. Sci pop means pop songs that carry science as aesthetic, theme or method. His music has a danceable side and a soul-pop side. He sings in Portuguese and English, in a warm baritenor voice, over Afro-Brazilian percussion.</p>
-        </details>
-        <details style="border:1px solid rgba(255,255,255,.12);padding:14px 18px;">
-          <summary style="cursor:pointer;font-weight:700;color:#fff;">Where is WELI based and where does he perform?</summary>
-          <p style="margin:10px 0 0;color:rgba(244,247,251,.82);">Sydney and Canberra, performing across Australia and internationally by arrangement.</p>
-        </details>
-        <details style="border:1px solid rgba(255,255,255,.12);padding:14px 18px;">
-          <summary style="cursor:pointer;font-weight:700;color:#fff;">Where can I listen to WELI?</summary>
-          <p style="margin:10px 0 0;color:rgba(244,247,251,.82);">On Spotify, Apple Music, YouTube, TIDAL and Amazon Music, linked at the top of this page.</p>
-        </details>
-        <details style="border:1px solid rgba(255,255,255,.12);padding:14px 18px;">
-          <summary style="cursor:pointer;font-weight:700;color:#fff;">What makes WELI different?</summary>
-          <p style="margin:10px 0 0;color:rgba(244,247,251,.82);">He is a Brazilian artist and a PhD evolutionary ecologist, AAAS Dance Your PhD Overall Winner 2024, and founder of the creative innovation studio WildWooHoo.</p>
-        </details>
-      </div>
-    </section>
-
-    <!-- ===== CLOSING BAND ===== -->
-    <section class="music-bookings-band">
-      <div class="music-bookings-band-inner">
-        <div>
-          <p class="music-bookings-stamp">Live · Festival · Collaboration</p>
-          <h2>Book WELI for a set, festival slot or collaboration.</h2>
-          <p>Sung in Portuguese and English. Sydney and Canberra based, performing across Australia. Original sets, features and creative partnerships. Press kit and details on enquiry.</p>
-        </div>
-        <a class="music-bookings-cta-btn" href="/enquire/">
-          <span>Enquire about a date</span>
-          <svg viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
-            <line x1="0" y1="6" x2="24" y2="6"/>
-            <polyline points="18,1 24,6 18,11"/>
-          </svg>
-        </a>
-      </div>
-    </section>
-
-    <footer class="music-footer">
-      <div class="music-footer-inner">
-        <span class="music-footer-meta">© <span id="year2"></span> WELI · Sydney | Canberra</span>
-        <nav class="music-footer-nav">
-          <a href="https://www.instagram.com/welimusic/" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a href="https://www.tiktok.com/@welimusician" target="_blank" rel="noopener noreferrer">TikTok</a>
-          <a href="https://www.youtube.com/@welimusician" target="_blank" rel="noopener noreferrer">YouTube</a>
-          <a href="https://open.spotify.com/intl-pt/artist/50lLmw55L8IEvin7efZ063" target="_blank" rel="noopener noreferrer">Spotify</a>
-          <a href="https://shop.wildwoohoo.com" target="_blank" rel="noopener noreferrer">Shop</a>
-          <a href="https://buymeacoffee.com/weli" target="_blank" rel="noopener noreferrer">Support</a>
-        </nav>
-      </div>
-    </footer>
-
-    <div class="music-mini-player" id="musicMiniPlayer">
-      <div class="music-mini-player-main">
-        <img id="miniArt" alt="Current release cover art" loading="lazy">
-        <div>
-          <strong id="miniTitle"></strong>
-          <span id="miniSub"></span>
-        </div>
-      </div>
-      <a id="miniOpen" class="music-button compact" href="#" target="_blank" rel="noopener noreferrer">Open</a>
     </div>
   </div>
+</section>
 
-  <script src="/assets/js/music-app.js?v=20260621"></script>
-  <script src="/site-clock.js?v=20261120c"></script>
-  <script src="/site-effects.js?v=20261120c"></script>
-  <script>
-    (function(){ var y = document.getElementById('year2'); if (y) y.textContent = new Date().getFullYear(); })();
-  </script>
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="row">
+      <h2 class="row-title" id="faq-title">Booking and listening.</h2>
+      <div class="row-body">
+        <div class="faq">
+          <details>
+            <summary>Can I book WELI for a live performance?</summary>
+            <p>Yes. WELI performs original sets, features and creative collaborations across Australia, sung in Portuguese and English, based in Sydney and Canberra. <a href="/enquire/">Enquire about a date</a>.</p>
+          </details>
+          <details>
+            <summary>What kind of music does WELI perform?</summary>
+            <p>WELI's music now focuses on sci pop. Sci pop means pop songs that carry science as aesthetic, theme or method. His music has a danceable side and a soul-pop side. He sings in Portuguese and English, in a warm baritenor voice, over Afro-Brazilian percussion.</p>
+          </details>
+          <details>
+            <summary>Where is WELI based and where does he perform?</summary>
+            <p>Sydney and Canberra, performing across Australia and internationally by arrangement.</p>
+          </details>
+          <details>
+            <summary>Where can I listen to WELI?</summary>
+            <p>On Spotify, Apple Music, YouTube, TIDAL and Amazon Music, linked at the top of this page.</p>
+          </details>
+          <details>
+            <summary>What makes WELI different?</summary>
+            <p>He is a Brazilian artist and a PhD evolutionary ecologist, AAAS Dance Your PhD Overall Winner 2024, and founder of the creative innovation studio WildWooHoo.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="book-title">
+  <div class="wrap band-inner">
+    <div>
+      <h2 id="book-title">Book WELI for a set, festival slot or collaboration.</h2>
+      <p>Sung in Portuguese and English. Based in Sydney and Canberra, performing across Australia. Original sets, features and creative partnerships. Press kit and details on enquiry.</p>
+    </div>
+    <a class="btn" href="/enquire/">Enquire about a date</a>
+  </div>
+</section>
+
+<section class="follow" aria-labelledby="follow-title">
+  <div class="wrap">
+    <h2 class="follow-title" id="follow-title">Follow and support</h2>
+    <ul class="chips">
+      <li><a href="https://www.instagram.com/welimusic/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      <li><a href="https://www.tiktok.com/@welimusician" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+      <li><a href="https://www.youtube.com/@welimusician" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      <li><a href="https://open.spotify.com/intl-pt/artist/50lLmw55L8IEvin7efZ063" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+      <li><a href="https://shop.wildwoohoo.com" target="_blank" rel="noopener noreferrer">Shop</a></li>
+      <li><a href="https://buymeacoffee.com/weli" target="_blank" rel="noopener noreferrer">Support</a></li>
+    </ul>
+  </div>
+</section>
+
+<div class="music-mini-player" id="musicMiniPlayer">
+  <div class="music-mini-player-main">
+    <img id="miniArt" alt="Current release cover art" loading="lazy">
+    <div>
+      <strong id="miniTitle"></strong>
+      <span id="miniSub"></span>
+    </div>
+  </div>
+  <a id="miniOpen" class="btn" href="#" target="_blank" rel="noopener noreferrer">Open</a>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-name">Dr WELI</div>
+        <p>Scientist and sci pop artist. Based in Sydney, working in Canberra and Australia-wide. Founder of <a href="https://wildwoohoo.com/">WildWooHoo</a>.</p>
+      </div>
+      <div class="foot-menus">
+        <div>
+          <p class="foot-h">Speaking and workshops</p>
+          <a href="/program/corporate/">Corporate</a>
+          <a href="/program/universities/">Universities</a>
+          <a href="/program/schools/">Schools</a>
+          <a href="/program/science-art/">Science &times; Art</a>
+        </div>
+        <div>
+          <p class="foot-h">Work</p>
+          <a href="/music/">Music</a>
+          <a href="/bioacoustics/">Bioacoustics project</a>
+          <a href="/media/">Press</a>
+          <a href="/press/">Press kit</a>
+          <a href="/academic/">Academic</a>
+        </div>
+        <div>
+          <p class="foot-h">Contact</p>
+          <a href="/enquire/">Enquire</a>
+          <a href="mailto:bookings@drweli.com">bookings@drweli.com</a>
+          <a href="https://wildwoohoo.com/">wildwoohoo.com</a>
+          <a href="/">Home</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>WildWooHoo &middot; ABN 61 239 662 726</span></div>
+  </div>
+</footer>
+<script src="/assets/js/light.js?v=20261214a" defer></script>
+<script src="/assets/js/music-app.js?v=20260621"></script>
+<script>
+  /* Phones: the "now playing" bar appears once the full player has scrolled out of view. */
+  (function () {
+    var player = document.querySelector('.player'), bar = document.getElementById('musicMiniPlayer');
+    if (!player || !bar) return;
+    function sync() { bar.classList.toggle('is-on', player.getBoundingClientRect().bottom < 68); }
+    window.addEventListener('scroll', sync, { passive: true });
+    sync();
+  })();
+</script>
 </body>
 </html>

@@ -1,0 +1,58 @@
+/* drweli.com enquiry page (/enquire/): page-family styles on top of light.css. Tokens from light.css only.
+   The class names the form script uses (.contact-form, .contact-choice, .is-selected, .contact-dynamic) are kept. */
+
+/* Hero: the promise on the left, what can be booked on the right */
+@media (min-width: 901px) { .enquire-hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); } }
+.enquire-hero h1 { margin-bottom: 22px; }
+.enquire-hero .deal { margin-bottom: 0; }
+.enquire-hero .deal + .deal { margin-top: 14px; }
+.services { list-style: none; margin: 0; padding: 6px clamp(22px, 3vw, 32px); background: var(--white); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow-soft); }
+.services li { position: relative; padding: 16px 0 16px 26px; border-bottom: 1px solid var(--line); color: var(--ink); font-weight: 500; line-height: 1.45; }
+.services li:last-child { border-bottom: 0; }
+.services li::before { content: ""; position: absolute; left: 0; top: calc(16px + .72em); width: 12px; height: 2px; background: var(--cobalt); }
+
+/* The form: it is the point of the page, so it starts close under the hero */
+.form-section { padding-top: clamp(32px, 4vw, 56px); }
+.enquiry, .contact-side { max-width: 920px; }
+.contact-form-panel { background: var(--white); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow-soft); padding: clamp(20px, 4vw, 44px); }
+.contact-form { display: grid; gap: 34px; }
+.contact-step-title { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; font-size: var(--fs-h3); }
+.step-n { flex: none; width: 32px; height: 32px; border-radius: 999px; background: var(--cobalt-tint); color: var(--cobalt); font: 600 .9375rem/32px var(--font); text-align: center; letter-spacing: 0; }
+
+.contact-choice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.contact-choice { position: relative; display: grid; align-content: start; gap: 6px; padding: 20px 56px 20px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); cursor: pointer; transition: border-color .15s, background .15s; }
+.contact-choice input { position: absolute; opacity: 0; pointer-events: none; }
+.contact-choice strong { font-size: 1.15rem; line-height: 1.3; font-variation-settings: "wdth" 104; }
+.contact-choice span { font-size: var(--fs-small); line-height: 1.5; }
+.contact-choice::after { content: ""; position: absolute; top: 22px; right: 20px; width: 18px; height: 18px; border: 2px solid var(--line); border-radius: 50%; background: var(--white); }
+.contact-choice:hover { border-color: var(--cobalt); }
+.contact-choice.is-selected { border-color: var(--cobalt); background: var(--cobalt-tint); box-shadow: inset 0 0 0 1px var(--cobalt); }
+.contact-choice.is-selected::after { border: 6px solid var(--cobalt); }
+.contact-choice:has(input:focus-visible) { outline: 3px solid var(--cobalt); outline-offset: 3px; }
+.form select { text-overflow: ellipsis; }
+@media (max-width: 640px) { .contact-choice-grid { grid-template-columns: 1fr; } }
+
+.contact-dynamic[hidden] { display: none !important; }
+.phone-row { display: flex; gap: 8px; }
+.form .phone-row input[name="phone_code"] { flex: none; width: 86px; }
+.form .phone-row input[type="tel"] { flex: 1; min-width: 0; }
+.field-label { font: 500 .8125rem/1.3 var(--font); color: var(--ink); }
+.goals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
+.field .goals label { display: flex; align-items: center; gap: 12px; padding: 9px 0; font: 400 1rem/1.4 var(--font); color: var(--ink); cursor: pointer; }
+.goals input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--cobalt); }
+@media (max-width: 560px) { .goals { grid-template-columns: 1fr; } }
+
+.contact-submit-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+.contact-note { margin: 0; font-size: .875rem; }
+.contact-preview:empty { display: none; }
+
+/* Under the form: email directly and the social links */
+.after-form { padding-top: 0; }
+.contact-side h2 { font-size: var(--fs-h3); line-height: 1.2; margin-bottom: 14px; }
+.contact-direct a { display: inline-block; font-size: 1.2rem; font-weight: 600; overflow-wrap: anywhere; margin-bottom: 8px; }
+.contact-social-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+.contact-social-grid .contact-social-link { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--white); color: var(--ink); text-decoration: none; transition: border-color .15s, color .15s; }
+.contact-social-grid .contact-social-link:hover { border-color: var(--cobalt); color: var(--cobalt); }
+.contact-social-svg { width: 20px; height: 20px; }
+@media (max-width: 440px) { .contact-social-grid { display: grid; grid-template-columns: repeat(3, 46px); } }
+.enquire-band .btn { justify-self: start; }

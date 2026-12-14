@@ -1,0 +1,38 @@
+/* drweli.com press kit (/press/): page-family styles on top of light.css. Tokens from light.css only. */
+
+/* The lede's in-page links read as part of the sentence, marked by a cobalt underline */
+.press-page .lede a { color: var(--ink); text-decoration-color: var(--cobalt); }
+.press-page .lede a:hover { color: var(--cobalt); }
+
+/* Bios: three cards to copy from */
+.bios { display: grid; gap: 20px; }
+.bio .kicker { margin-bottom: 10px; }
+.bio p:not(.kicker) { color: var(--ink); }
+
+/* Key facts */
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin: 0; }
+.fact { padding: 15px 0 16px; border-top: 1px solid var(--line); }
+.fact dt { font: 600 var(--fs-label)/1.4 var(--font); color: var(--cobalt); margin-bottom: 4px; }
+.fact dd { margin: 0; color: var(--ink); font-weight: 500; line-height: 1.5; text-wrap: balance; }
+@media (max-width: 560px) { .facts { grid-template-columns: 1fr; } }
+
+/* Quotes */
+.quotes { display: grid; gap: 20px; }
+.quote { margin: 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); padding: clamp(22px, 3vw, 32px); box-shadow: var(--shadow-soft); }
+.quote blockquote { margin: 0; }
+.quote blockquote p { font-size: 1.1875rem; line-height: 1.55; color: var(--ink); margin: 0; }
+.quote figcaption { margin-top: 14px; font-size: var(--fs-label); line-height: 1.5; }
+
+/* Link lists */
+.links { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.links li { border-bottom: 1px solid var(--line); }
+.links a { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 2px 16px 0; color: var(--ink); font-weight: 500; line-height: 1.5; text-decoration: none; }
+.links a::after { content: ""; flex: none; width: 9px; height: 9px; border-top: 2px solid var(--cobalt); border-right: 2px solid var(--cobalt); transform: rotate(45deg); transition: transform .2s; }
+.links a:hover { color: var(--cobalt); }
+.links a:hover::after { transform: translateX(3px) rotate(45deg); }
+
+/* Press contact band */
+.press-contact p { margin-bottom: .8em; }
+.press-contact a { overflow-wrap: anywhere; }
+.press-contact .response { margin-top: 1.4em; font-size: var(--fs-small); }
+.press-contact .btn-line { justify-self: start; }

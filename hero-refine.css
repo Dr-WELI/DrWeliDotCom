@@ -453,3 +453,8 @@ body.home-page::before{ opacity:.06 !important; }   /* dial back the global grai
     animation:none;
   }
 }
+
+/* 14 Dec 2026: one line under the lead, to the bioacoustics project */
+.hero-detail .hero-now{margin:12px 0 0;font-size:.95rem;line-height:1.5}
+.hero-detail .hero-now a{color:inherit;text-decoration:underline;text-underline-offset:.2em;text-decoration-color:rgba(255,255,255,.45)}
+.hero-detail .hero-now a:hover{text-decoration-color:currentColor}

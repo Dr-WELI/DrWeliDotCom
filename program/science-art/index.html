@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Turn your knowledge into art, Sydney and Canberra · Dr WELI</title>
 <meta name="description" content="How To Turn Your Knowledge Into Art That Connects: package research or expertise into a song, film or performance for the public. Plus science-art commissions." />
-<link rel="stylesheet" href="/styles.css" />
-<link rel="stylesheet" href="/program/program.css" />
-<link rel="stylesheet" href="/program/program-archive.css?v=20260731" />
+<script>document.documentElement.classList.add('js')</script>
+<meta name="theme-color" content="#F8F9FB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..112,400..650&display=swap">
+<link rel="stylesheet" href="/assets/css/light.css?v=20261214a">
+<link rel="stylesheet" href="/assets/css/light-program.css?v=20261214a">
 <!-- BEGIN: SEO-INJECT -->
 <link rel="canonical" href="https://drweli.com/program/science-art/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -15,7 +19,6 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="shortcut icon" href="/favicon.ico">
-<meta name="theme-color" content="#FFD33A">
 <meta name="author" content="Dr WELI">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -102,404 +105,341 @@
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WRQ9VJ2S76"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WRQ9VJ2S76');</script>
-<link rel="stylesheet" href="/refine.css?v=20261120b">
 </head>
-
-<body class="program-page archive-page theme-sciart">
-
-<!-- ===== UTILITY RIBBON ===== -->
-<div class="archive-ribbon">
-  <div class="left">
-    <span><span class="pulse"></span><span class="live">Open call</span></span>
-    <a class="meta ribbon-link" href="/">WELI</a>
-    <a class="meta ribbon-link" href="/program/">← All programs</a>
-  </div>
-  <div class="right">
-    <span class="meta">Science × Art</span>
-    <span class="clock" id="archiveClock">00:00:00</span>
-  </div>
-</div>
-
-<!-- ===== SITE HEADER ===== -->
-<header class="site-header program-header">
-  <a class="brand" href="/">WELI</a>
-  <button class="program-secondary-toggle" id="programMenuToggle">☰</button>
-  <div class="program-secondary-menu" id="programSecondaryMenu">
-    <a href="/enquire/" class="program-menu-enquire">Enquire</a>
-    <a href="/">Home</a>
-    <a href="/music">Music</a>
-    <a href="/academic">Academic</a>
-    <a href="/program">Speaking &amp; Workshops</a>
+<body class="program-page theme-sciart">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap site-head-bar">
+    <a class="brand" href="/">WELI</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/music/">Music</a>
+      <a href="/program/" aria-current="page">Speaking and workshops</a>
+      <a href="/bioacoustics/">Bioacoustics</a>
+      <a href="/media/">Press</a>
+      <a href="/academic/">Academic</a>
+      <a class="btn nav-cta" href="/enquire/">Enquire</a>
+    </nav>
+    <a class="btn head-cta" href="/enquire/">Enquire</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-  <!-- ===== TIMELINE BACKDROP - text-free ===== -->
-  <section class="archive-timeline" aria-hidden="true">
-    <article class="archive-era" data-step="1">
-      <span class="era-num">01</span>
-      <svg class="era-glyph" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".9">
-        <polygon points="100,30 170,100 100,170 30,100"/>
-        <polygon points="100,60 140,100 100,140 60,100"/>
-      </svg>
-    </article>
-    <article class="archive-era" data-step="2">
-      <span class="era-num">02</span>
-      <svg class="era-glyph" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".9">
-        <path d="M30 100 Q 100 30 170 100"/>
-        <path d="M30 130 Q 100 60 170 130"/>
-        <circle cx="100" cy="100" r="6" fill="currentColor"/>
-      </svg>
-    </article>
-    <article class="archive-era" data-step="3">
-      <span class="era-num">03</span>
-      <svg class="era-glyph" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1">
-        <rect x="40" y="40" width="120" height="120" stroke-dasharray="4 4"/>
-        <circle cx="100" cy="100" r="40"/>
-      </svg>
-    </article>
-    <article class="archive-era" data-step="4">
-      <span class="era-num">04</span>
-      <svg class="era-glyph" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.1">
-        <circle cx="100" cy="100" r="60"/>
-        <circle cx="100" cy="100" r="40" stroke-dasharray="3 5"/>
-        <line x1="100" y1="40" x2="100" y2="160"/>
-      </svg>
-    </article>
-  </section>
-
-  <!-- ===== HERO ===== -->
-  <div class="archive-hero-wrap">
-    <article class="archive-hero" id="archiveHero">
-
-      <span class="archive-tick tl"></span>
-      <span class="archive-tick tr"></span>
-      <span class="archive-tick bl"></span>
-      <span class="archive-tick br"></span>
-
-      <div class="archive-rail tl">05 / Science × Art</div>
-      <div class="archive-rail tr">Sector · Culture</div>
-      <div class="archive-rail bl">Workshop → residency</div>
-      <div class="archive-rail br">2026</div>
-
-      <div class="archive-hero-bg">
-        <div class="streak"></div>
-        <div class="streak s2"></div>
-        <div class="glow"></div>
+<section class="masthead">
+  <div class="wrap hero hero-text">
+    <div>
+      <p class="kicker"><a href="/program/">All programs</a> <span aria-hidden="true">/</span> Science &times; Art</p>
+      <h1>Turn your research or institutional theme into a piece of culture that travels.</h1>
+      <p class="lede">Film, music, performance, campaigns.</p>
+      <ul class="chips" aria-label="Formats">
+        <li><a href="#formats">Workshop</a></li>
+        <li><a href="#formats">Lab</a></li>
+        <li><a href="#formats">Residency</a></li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="/enquire/">Start a collaboration</a>
       </div>
-
-      <div class="archive-hero-content">
-        <div class="archive-hero-title-block">
-          <div class="archive-hero-cat">
-            <span class="num">04</span>
-            <span class="rule"></span>
-            <span>Audience</span>
-          </div>
-          <h1 class="archive-hero-title archive-title-reveal">
-            <span>Science</span><span class="ampersand">×</span><span>Art</span>
-          </h1>
-          <p class="archive-hero-sub">Turn your research or institutional theme into <em>a piece of culture that travels</em>. Film, music, performance, campaigns.</p>
-          <p class="archive-hero-academic">Evolutionary ecologist (PhD, ANU) · AAAS <em>Dance Your PhD</em> Overall Winner 2024 · WildWooHoo studio · Canberra and Australia-wide</p>
-          <div class="archive-hero-formats">
-            <a class="archive-hero-format-chip" href="#formats"><span class="dot"></span><span>Workshop</span></a>
-            <a class="archive-hero-format-chip" href="#formats"><span class="dot"></span><span>Lab</span></a>
-            <a class="archive-hero-format-chip" href="#formats"><span class="dot"></span><span>Residency</span></a>
-          </div>
-          <a class="archive-hero-cta" href="/enquire/">
-            <span>Start a collaboration</span>
-            <svg viewBox="0 0 30 12" fill="none" stroke="currentColor" stroke-width="1.4">
-              <line x1="0" y1="6" x2="28" y2="6"/>
-              <polyline points="22,1 28,6 22,11"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <!-- ===== AS FEATURED IN (verified press) ===== -->
-  <div class="press-strip" style="max-width:1280px;margin:22px auto 0;padding:0 clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;font-size:12px;letter-spacing:.03em;line-height:1.4;">
-    <span style="text-transform:uppercase;letter-spacing:.16em;font-weight:700;opacity:.55;">As featured in</span>
-    <a href="https://www.science.org/content/article/kangaroo-research-wins-dance-phd-contest" target="_blank" rel="noopener" style="font-weight:600;">Science / AAAS</a>
-    <a href="https://www.npr.org/2024/03/05/1235911164/kangaroo-time-wins-the-annual-dance-your-phd-contest-in-australia" target="_blank" rel="noopener" style="font-weight:600;">NPR</a>
-    <a href="https://www.theguardian.com/science/2024/feb/27/kangaroo-time-anu-scientist-global-science-prize-aaas-dance-your-phd-competition" target="_blank" rel="noopener" style="font-weight:600;">The Guardian</a>
-    <a href="https://www.smithsonianmag.com/smart-news/watch-this-years-dance-your-phd-contest-winner-a-musical-celebration-of-kangaroo-behavior-180983865/" target="_blank" rel="noopener" style="font-weight:600;">Smithsonian</a>
-    <a href="https://www.abc.net.au/news/2024-02-28/act-weli-anu-academic-dance-your-phd-kangaroo-time-socialisation/103519188" target="_blank" rel="noopener" style="font-weight:600;">ABC</a>
-  </div>
-
-  <!-- ===== DECISION DOSSIER ===== -->
-  <section class="archive-dossier" id="decision">
-    <div class="archive-dossier-grid">
-
-      <div class="archive-dossier-cell">
-        <div class="label">Who it's for</div>
-        <ul>
-          <li>Research institutes &amp; university labs</li>
-          <li>Cultural orgs, museums, festivals</li>
-          <li>Public-good funders &amp; foundations</li>
-          <li>Comms, engagement, and policy teams</li>
-        </ul>
-      </div>
-
-      <div class="archive-dossier-cell">
-        <div class="label">What partners walk away with</div>
-        <ul>
-          <li>A real piece of culture tied to their work</li>
-          <li>Reach beyond their usual audience</li>
-          <li>A method they can repeat with their next theme</li>
-        </ul>
-      </div>
-
-      <div class="archive-dossier-cell">
-        <div class="label">Formats</div>
-        <ul>
-          <li>Sprint workshop (1 to 3 days)</li>
-          <li>Creative lab (multi-session)</li>
-          <li>Residency or partnership build</li>
-        </ul>
-      </div>
-
-      <div class="archive-dossier-cell cta-cell">
-        <div>
-          <div class="label">Quick request</div>
-          <p>Share your theme, the audience you want to reach, and the funding window. I'll come back with a scoped collaboration.</p>
-        </div>
-        <a class="btn-cta" href="/enquire/">Explore fit →</a>
-      </div>
-
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== FORMATS ===== -->
-  <section class="archive-section" id="formats">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Delivery<br/>Formats</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">Sprint · Lab · Residency</span>
-        <p class="archive-section-update">Pick the depth of engagement that matches your funding window and audience reach.</p>
+<section class="proof" aria-label="Record">
+  <div class="wrap">
+    <ul>
+      <li><strong>Evolutionary ecologist</strong> PhD, ANU</li>
+      <li><strong>AAAS Dance Your PhD</strong> Overall Winner 2024</li>
+      <li><strong><img src="/wwh-brand/wildwoohoo-logo-512.png" class="wwh-mark" alt="" width="20" height="20" loading="lazy" decoding="async">WildWooHoo studio</strong></li>
+      <li><strong>Canberra and Australia-wide</strong></li>
+    </ul>
+    <p class="press"><span>As featured in</span>
+      <a href="https://www.science.org/content/article/kangaroo-research-wins-dance-phd-contest" target="_blank" rel="noopener">Science / AAAS</a>
+      <a href="https://www.npr.org/2024/03/05/1235911164/kangaroo-time-wins-the-annual-dance-your-phd-contest-in-australia" target="_blank" rel="noopener">NPR</a>
+      <a href="https://www.theguardian.com/science/2024/feb/27/kangaroo-time-anu-scientist-global-science-prize-aaas-dance-your-phd-competition" target="_blank" rel="noopener">The Guardian</a>
+      <a href="https://www.smithsonianmag.com/smart-news/watch-this-years-dance-your-phd-contest-winner-a-musical-celebration-of-kangaroo-behavior-180983865/" target="_blank" rel="noopener">Smithsonian</a>
+      <a href="https://www.abc.net.au/news/2024-02-28/act-weli-anu-academic-dance-your-phd-kangaroo-time-socialisation/103519188" target="_blank" rel="noopener">ABC</a>
+    </p>
+  </div>
+</section>
+
+<section class="section" id="decision" aria-labelledby="decision-h">
+  <div class="wrap">
+    <h2 class="sr-only" id="decision-h">At a glance</h2>
+    <div class="brief-grid">
+      <div class="card">
+        <h3>Who it's for</h3>
+        <ul>
+  <li>Research institutes and university labs</li>
+  <li>Cultural organisations, museums, festivals</li>
+  <li>Public-good funders and foundations</li>
+  <li>Comms, engagement, and policy teams</li>
+</ul>
       </div>
-    </header>
+      <div class="card">
+        <h3>What partners walk away with</h3>
+        <ul>
+  <li>A real piece of culture tied to their work</li>
+  <li>Reach beyond their usual audience</li>
+  <li>A method they can repeat with their next theme</li>
+</ul>
+      </div>
+      <div class="card">
+        <h3>Formats</h3>
+        <ul>
+  <li>Sprint workshop (1 to 3 days)</li>
+  <li>Creative lab (multi-session)</li>
+  <li>Residency or partnership build</li>
+</ul>
+      </div>
+      <div class="card brief-cta">
+        <h3>Quick request</h3>
+        <p>Share your theme, the audience you want to reach, and the funding window. I'll come back with a scoped collaboration.</p>
+        <a class="btn" href="/enquire/">Explore fit</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <div class="archive-formats">
-      <article class="archive-format">
-        <div class="num">F.01</div>
+<section class="section deep" id="formats" aria-labelledby="formats-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="formats-h">Delivery formats.</h2>
+      <p>Pick the depth of engagement that matches your funding window and audience reach.</p>
+    </div>
+    <div class="cards three">
+      <article class="card">
         <h3>Workshop</h3>
         <ul>
-          <li>Focused ideation &amp; prototype sessions</li>
-          <li>Good for teams starting collaboration</li>
-          <li>Short, practical, decision-ready output</li>
-        </ul>
+  <li>Focused ideation and prototype sessions</li>
+  <li>Good for teams starting collaboration</li>
+  <li>Short, practical, decision-ready output</li>
+</ul>
       </article>
-      <article class="archive-format">
-        <div class="num">F.02</div>
+      <article class="card">
         <h3>Creative lab</h3>
         <ul>
-          <li>Multi-session experimentation process</li>
-          <li>Rapid testing &amp; collaborative development</li>
-          <li>Builds reusable cross-disciplinary methods</li>
-        </ul>
+  <li>Multi-session experimentation process</li>
+  <li>Rapid testing and collaborative development</li>
+  <li>Builds reusable cross-disciplinary methods</li>
+</ul>
       </article>
-      <article class="archive-format">
-        <div class="num">F.03</div>
-        <h3>Residency / partnership</h3>
+      <article class="card">
+        <h3>Residency or partnership</h3>
         <ul>
-          <li>Embedded, longer-horizon co-creation</li>
-          <li>Institution &amp; cultural partner alignment</li>
-          <li>Campaign, showcase, or strategic outputs</li>
-        </ul>
+  <li>Embedded, longer-horizon co-creation</li>
+  <li>Institution and cultural partner alignment</li>
+  <li>Campaign, showcase, or strategic outputs</li>
+</ul>
       </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== MAIN OFFER ===== -->
-  <section class="archive-section" id="build-a-piece">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Main<br/>offer</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">For research institutes, cultural orgs, and funders</span>
-        <p class="archive-section-update">The flagship engagement. Built on the same practice that turned a PhD on kangaroo behaviour into the AAAS <em>Dance Your PhD</em> Overall Winner 2024 piece.</p>
-      </div>
-    </header>
-
-    <div class="archive-themes-grid" style="grid-template-columns: 1fr;">
-      <article class="archive-theme-card" style="border-color: var(--signal, #c0392b);">
-        <div class="num">M.01 / Featured</div>
-        <h3>Build a Kangaroo Time-style piece around your theme</h3>
-        <p>A commissioned engagement where we take a research question, an institutional focus, or a campaign brief and turn it into <em>a real piece of culture</em> using the WildWooHoo studio process. We turn your research theme into a finished song, short film or performance for public release (the way Kangaroo Time turned kangaroo research into a music video). The output is the deliverable. A song, a short film, a performance, a public moment, a piece of integrated media. Designed to reach audiences your usual channels do not.</p>
-        <p style="margin-top:14px"><strong style="font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--signal,#c0392b);">How it runs</strong></p>
-        <p style="margin-top:0">Theme intake and concept workshop. A creative lab cycle with your team. Production through the <a href="https://wildwoohoo.com" target="_blank" rel="noopener"><img src="/wwh-brand/wildwoohoo-logo-512.png" class="wwh-mark" alt="WildWooHoo" style="width:1em;height:1em;display:inline-block;vertical-align:-.16em;margin-right:.18em;flex:none">WildWooHoo</a> studio and its collaborator network. Public release with you as named partner. Sized to your funding window, from a single piece to a multi-channel campaign.</p>
-        <p style="margin-top:10px"><a href="/enquire/?topic=Build%20a%20Kangaroo%20Time-style%20piece">Start a project →</a></p>
-      </article>
+<section class="section" id="build-a-piece" aria-labelledby="build-a-piece-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="build-a-piece-h">Main offer.</h2>
+      <p>The flagship engagement. Built on the same practice that turned a PhD on kangaroo behaviour into the AAAS <em>Dance Your PhD</em> Overall Winner 2024 piece.</p>
     </div>
-  </section>
-
-  <!-- ===== HOW IT WORKS ===== -->
-  <section class="archive-section" id="method">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">How it<br/>works</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">One method · Five steps</span>
-        <p class="archive-section-update">Film, music and performance are the formats. What a partner commissions is the method underneath: a complex theme turned into a finished creative work.</p>
+    <article class="card feature">
+      <p class="kicker">For research institutes, cultural organisations and funders</p>
+      <h3>Build a Kangaroo Time-style piece around your theme</h3>
+      <div class="feature-cols">
+        <div>
+          <p>A commissioned engagement where we take a research question, an institutional focus, or a campaign brief and turn it into <em>a real piece of culture</em> using the WildWooHoo studio process. We turn your research theme into a finished song, short film or performance for public release, the way Kangaroo Time turned kangaroo research into a music video.</p>
+          <p>The output is the deliverable: a song, a short film, a performance, a public moment, a piece of integrated media. It is designed to reach audiences your usual channels do not.</p>
+          <p><a class="btn-quiet" href="/enquire/?topic=Build%20a%20Kangaroo%20Time-style%20piece">Start a project</a></p>
+        </div>
+        <div>
+          <h4>How it runs</h4>
+          <ol class="steps">
+            <li>Theme intake and concept workshop.</li>
+            <li>A creative lab cycle with your team.</li>
+            <li>Production through the <a class="studio-link" href="https://wildwoohoo.com" target="_blank" rel="noopener"><img src="/wwh-brand/wildwoohoo-logo-512.png" class="wwh-mark" alt="" width="20" height="20" loading="lazy" decoding="async">WildWooHoo</a> studio and its collaborator network.</li>
+            <li>Public release with you as named partner.</li>
+          </ol>
+          <p>Sized to your funding window, from a single piece to a multi-channel campaign.</p>
+        </div>
       </div>
-    </header>
+    </article>
+  </div>
+</section>
 
-    <div class="archive-themes-grid" style="grid-template-columns: 1fr;">
-      <article class="archive-theme-card">
-        <div class="num">M.02 / Five steps</div>
-        <p><strong>Start with a real idea:</strong> a genuine theme worth carrying, drawn from the research. <strong>Find the human angle:</strong> audiences remember what they feel, not what they are told. <strong>Translate it:</strong> the research carries into music, film, movement or image, often by connecting it to another world. Most people explain; we translate. <strong>Bring people in:</strong> the idea runs all the way to a finished work that invites people to take part, not just watch. <strong>Leave one clear thing:</strong> the release closes on a single idea people keep, with named credit and reportable reach.</p>
-      </article>
+<section class="section deep" id="method" aria-labelledby="method-h">
+  <div class="wrap">
+    <div class="row">
+      <h2 class="row-title" id="method-h">How it works.</h2>
+      <div class="row-body">
+        <p>Film, music and performance are the formats. What a partner commissions is the method underneath: a complex theme turned into a finished creative work.</p>
+        <ol class="steps">
+          <li><strong>Start with a real idea.</strong> A genuine theme worth carrying, drawn from the research.</li>
+          <li><strong>Find the human angle.</strong> Audiences remember what they feel, not what they are told.</li>
+          <li><strong>Translate it.</strong> The research carries into music, film, movement or image, often by connecting it to another world. Most people explain; we translate.</li>
+          <li><strong>Bring people in.</strong> The idea runs all the way to a finished work that invites people to take part, not just watch.</li>
+          <li><strong>Leave one clear thing.</strong> The release closes on a single idea people keep, with named credit and reportable reach.</li>
+        </ol>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== WORKSHOP THEMES ===== -->
-  <section class="archive-section" id="themes">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Workshop<br/>Themes</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">Five themes · Drawn from the WildWooHoo studio practice</span>
-        <p class="archive-section-update">Each one runs as a sprint workshop, a creative lab, or a longer residency. Pick the depth that fits your funding window and reach goals.</p>
-      </div>
-    </header>
-
-    <div class="archive-themes-grid">
-      <article class="archive-theme-card">
-        <div class="num">T.01</div>
+<section class="section" id="themes" aria-labelledby="themes-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="themes-h">Workshop themes.</h2>
+      <p>Five themes, drawn from the WildWooHoo studio practice. Each one runs as a sprint workshop, a creative lab, or a longer residency. Pick the depth that fits your funding window and reach goals.</p>
+    </div>
+    <div class="cards three">
+      <article class="card">
         <h3>Nature-science storytelling</h3>
         <p>Research translated into film, music, and visual story. Emotion-led, culturally fluent, designed for reach beyond academic channels.</p>
       </article>
-      <article class="archive-theme-card">
-        <div class="num">T.02</div>
+      <article class="card">
         <h3>Creative lab series</h3>
         <p>Multi-session experimentation for cross-disciplinary teams. Rapid testing, collaborative development, reusable methods you can run again later.</p>
       </article>
-      <article class="archive-theme-card">
-        <div class="num">T.03</div>
+      <article class="card">
         <h3>Transforming complex themes into compelling art</h3>
         <p>The Falling Walls Engage 2025 shortlisted workshop, adapted for institutions. Take a hard piece of research and shape it into work that lands with a specific audience without losing what made it worth doing.</p>
       </article>
-      <article class="archive-theme-card">
-        <div class="num">T.04</div>
+      <article class="card">
         <h3>Public-impact campaigns</h3>
-        <p>Collaborations built for reach, co-created with institutions, festivals, and cultural partners through <a href="https://wildwoohoo.com" target="_blank" rel="noopener" style="color:inherit;border-bottom:1px solid currentColor;"><img src="/wwh-brand/wildwoohoo-logo-512.png" class="wwh-mark" alt="WildWooHoo" style="width:1em;height:1em;display:inline-block;vertical-align:-.16em;margin-right:.18em;flex:none">WildWooHoo</a>.</p>
+        <p>Collaborations built for reach, co-created with institutions, festivals, and cultural partners through <a class="studio-link" href="https://wildwoohoo.com" target="_blank" rel="noopener"><img src="/wwh-brand/wildwoohoo-logo-512.png" class="wwh-mark" alt="" width="20" height="20" loading="lazy" decoding="async">WildWooHoo</a>.</p>
       </article>
-      <article class="archive-theme-card">
-        <div class="num">T.05</div>
+      <article class="card">
         <h3>Connecting science and culture in the creative space</h3>
         <p>Interconnected narratives across disciplines. A workshop for teams that want to see their work as part of a wider cultural conversation, and find the threads that link it to art, music, and public feeling.</p>
       </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== OUTCOMES ===== -->
-  <section class="archive-section" id="outcomes">
-    <div class="archive-outcomes">
-      <h3 class="archive-outcomes-title">Outcome<br/>focus</h3>
-      <ul class="archive-outcomes-list">
-        <li>A real piece of culture tied to your research or institutional theme</li>
-        <li>Reach into audiences your usual channels do not touch</li>
-        <li>Press coverage and named credit for your institution as cultural partner</li>
-        <li>A repeatable method your team can use on the next theme</li>
-        <li>Reportable engagement and impact data for funders, the engagement and reach data you report to close out a grant (acquittal)</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ===== PROOF ===== -->
-  <section class="archive-section" id="proof">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Proof<br/>in action</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">Project translation, flagship work</span>
-        <p class="archive-section-update"><strong>Kangaroo Time</strong> and <strong>Cabra da Peste (G.O.A.T.)</strong> demonstrate research translated into story, music, movement, and public engagement. <a href="https://wildwoohoo.com" target="_blank" rel="noopener" style="color:var(--accent-deep);text-decoration:underline;">WildWooHoo →</a> is the studio where these projects are built.</p>
-      </div>
-    </header>
-
-    <div class="archive-proof single">
-      <p class="archive-proof-cue">Transmission, flagship</p>
-      <div class="archive-proof-item">
-        <div class="archive-proof-frame">
-          <span class="archive-tick tl"></span><span class="archive-tick tr"></span>
-          <span class="archive-tick bl"></span><span class="archive-tick br"></span>
-          <iframe src="https://www.youtube.com/embed/RoSYO3fApEc" title="Science × Art flagship" allowfullscreen></iframe>
-        </div>
-        <p class="archive-proof-caption">// Flagship Science × Art storytelling, public-facing format</p>
+<section class="section deep" id="outcomes" aria-labelledby="outcomes-h">
+  <div class="wrap">
+    <div class="row">
+      <h2 class="row-title" id="outcomes-h">Outcome focus.</h2>
+      <div class="row-body">
+        <ul>
+  <li>A real piece of culture tied to your research or institutional theme</li>
+  <li>Reach into audiences your usual channels do not touch</li>
+  <li>Press coverage and named credit for your institution as cultural partner</li>
+  <li>A repeatable method your team can use on the next theme</li>
+  <li>Reportable engagement and impact data for funders: the engagement and reach data you report to close out a grant (acquittal)</li>
+</ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===== FAQ (for AEO + institutional/funder buyers) ===== -->
-  <section class="archive-section" id="faq">
-    <header class="archive-section-head">
-      <h2 class="archive-section-title">Partner<br/>FAQ</h2>
-      <div class="archive-section-meta">
-        <span class="archive-section-stamp">For institutes, cultural partners &amp; funders</span>
-        <p class="archive-section-update">The questions partners and funders ask most.</p>
-      </div>
-    </header>
-    <div class="archive-faq" style="max-width:760px;display:flex;flex-direction:column;gap:10px;">
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">What is the difference between a sprint, a creative lab and a residency?</summary>
-        <p style="margin:10px 0 0;">A sprint workshop runs 1 to 3 days, a creative lab runs over multiple sessions, and a residency or partnership is an embedded, longer-horizon co-creation. Each is sized to your funding window.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">What outputs do you deliver?</summary>
-        <p style="margin:10px 0 0;">A real piece of culture, a song, a short film, a performance, a public moment or integrated media, produced through the WildWooHoo studio and released with your institution as named partner.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Can you work within our grant or funding window?</summary>
-        <p style="margin:10px 0 0;">Yes. Engagements are sized from a single piece to a multi-channel campaign to fit your funding window and reach goals.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Do you provide engagement and impact data for funder acquittal?</summary>
-        <p style="margin:10px 0 0;">Yes. Reportable engagement and impact data is part of the deliverable.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Who is it for?</summary>
-        <p style="margin:10px 0 0;">Research institutes and university labs, cultural organisations, museums and festivals, and public-good funders and foundations.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Do you perform at science festivals or public events?</summary>
-        <p style="margin:10px 0 0;">Yes. WELI performs at science festivals and public events, turning research into film, music and performance that reaches a wide audience.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Do you work as a science communication consultant?</summary>
-        <p style="margin:10px 0 0;">Yes. WildWooHoo offers science communication and creative-engagement consultancy, helping institutions and funders turn research into culture that travels.</p>
-      </details>
-      <details style="border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:14px 18px;">
-        <summary style="cursor:pointer;font-weight:600;">Can you run a public engagement or science engagement program?</summary>
-        <p style="margin:10px 0 0;">Yes. We design public-engagement and science-engagement programs and campaigns, co-created with institutions, festivals and funders, with impact data for acquittal.</p>
-      </details>
+<section class="section" id="proof" aria-labelledby="proof-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="proof-h">Proof in action.</h2>
+      <p><strong>Kangaroo Time</strong> and <strong>Cabra da Peste (G.O.A.T.)</strong> demonstrate research translated into story, music, movement, and public engagement. Both came before the studio: the warm reception of Kangaroo Time inspired WELI to create <a href="https://wildwoohoo.com" target="_blank" rel="noopener">WildWooHoo</a>.</p>
     </div>
-  </section>
+    <div class="vgrid one">
+      <figure class="media-fig">
+        <div class="video-frame"><iframe src="https://www.youtube.com/embed/RoSYO3fApEc" title="Science &times; Art flagship" loading="lazy" allowfullscreen></iframe></div>
+        <figcaption>Flagship Science &times; Art storytelling, public-facing format</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
-  <!-- ===== BOOK CTA ===== -->
-  <section class="archive-book" id="book">
-    <div class="archive-book-inner">
+<section class="section deep" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="row">
       <div>
-        <div class="archive-book-stamp">Open a partnership</div>
-        <h2>Ready to shape a collaboration?</h2>
-        <p>Send your brief and partnership context to scope a feasible next step.</p>
+        <h2 class="row-title" id="faq-h">Partner FAQ.</h2>
+        <p class="row-note">The questions partners and funders ask most.</p>
       </div>
-      <a class="archive-hero-cta" href="/enquire/">
-        <span>Start a conversation</span>
-        <svg viewBox="0 0 30 12" fill="none" stroke="currentColor" stroke-width="1.4">
-          <line x1="0" y1="6" x2="28" y2="6"/>
-          <polyline points="22,1 28,6 22,11"/>
-        </svg>
-      </a>
+      <div class="row-body">
+        <div class="faq">
+          <details>
+            <summary>What is the difference between a sprint, a creative lab and a residency?</summary>
+            <p>A sprint workshop runs 1 to 3 days, a creative lab runs over multiple sessions, and a residency or partnership is an embedded, longer-horizon co-creation. Each is sized to your funding window.</p>
+          </details>
+          <details>
+            <summary>What outputs do you deliver?</summary>
+            <p>A real piece of culture, a song, a short film, a performance, a public moment or integrated media, produced through the WildWooHoo studio and released with your institution as named partner.</p>
+          </details>
+          <details>
+            <summary>Can you work within our grant or funding window?</summary>
+            <p>Yes. Engagements are sized from a single piece to a multi-channel campaign to fit your funding window and reach goals.</p>
+          </details>
+          <details>
+            <summary>Do you provide engagement and impact data for funder acquittal?</summary>
+            <p>Yes. Reportable engagement and impact data is part of the deliverable.</p>
+          </details>
+          <details>
+            <summary>Who is it for?</summary>
+            <p>Research institutes and university labs, cultural organisations, museums and festivals, and public-good funders and foundations.</p>
+          </details>
+          <details>
+            <summary>Do you perform at science festivals or public events?</summary>
+            <p>Yes. WELI performs at science festivals and public events, turning research into film, music and performance that reaches a wide audience.</p>
+          </details>
+          <details>
+            <summary>Do you work as a science communication consultant?</summary>
+            <p>Yes. WildWooHoo offers science communication and creative-engagement consultancy, helping institutions and funders turn research into culture that travels.</p>
+          </details>
+          <details>
+            <summary>Can you run a public engagement or science engagement program?</summary>
+            <p>Yes. We design public-engagement and science-engagement programs and campaigns, co-created with institutions, festivals and funders, with impact data for acquittal.</p>
+          </details>
+        </div>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-<!-- ===== LEGAL FOOTER ===== -->
-<footer class="site-legal-footer" style="max-width:1280px;margin:56px auto 0;padding:20px 28px 28px;border-top:1px solid rgba(127,127,127,.18);font-size:12px;color:rgba(127,127,127,.85);text-align:center;letter-spacing:.04em;font-family:'Inter',system-ui,-apple-system,sans-serif;">
-  WildWooHoo · ABN 61 239 662 726
-</footer>
+<section class="band" id="book" aria-labelledby="book-h">
+  <div class="wrap band-inner">
+    <div>
+      <h2 id="book-h">Ready to shape a collaboration?</h2>
+      <p>Send your brief and partnership context to scope a feasible next step.</p>
+    </div>
+    <a class="btn" href="/enquire/">Start a conversation</a>
+  </div>
+</section>
 
 </main>
 
-<script src="/program/program.js"></script>
-<script src="/program/program-archive.js?v=20261120c"></script>
-
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-name">Dr WELI</div>
+        <p>Scientist and sci pop artist. Based in Sydney, working in Canberra and Australia-wide. Founder of <a href="https://wildwoohoo.com/">WildWooHoo</a>.</p>
+      </div>
+      <div class="foot-menus">
+        <div>
+          <p class="foot-h">Speaking and workshops</p>
+          <a href="/program/corporate/">Corporate</a>
+          <a href="/program/universities/">Universities</a>
+          <a href="/program/schools/">Schools</a>
+          <a href="/program/science-art/">Science &times; Art</a>
+        </div>
+        <div>
+          <p class="foot-h">Work</p>
+          <a href="/music/">Music</a>
+          <a href="/bioacoustics/">Bioacoustics project</a>
+          <a href="/media/">Press</a>
+          <a href="/press/">Press kit</a>
+          <a href="/academic/">Academic</a>
+        </div>
+        <div>
+          <p class="foot-h">Contact</p>
+          <a href="/enquire/">Enquire</a>
+          <a href="mailto:bookings@drweli.com">bookings@drweli.com</a>
+          <a href="https://wildwoohoo.com/">wildwoohoo.com</a>
+          <a href="/">Home</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>WildWooHoo &middot; ABN 61 239 662 726</span></div>
+  </div>
+</footer>
+<script src="/assets/js/light.js?v=20261214a" defer></script>
 </body>
 </html>

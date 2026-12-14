@@ -1,0 +1,32 @@
+/* drweli.com academic page (/academic/): page-family styles on top of light.css. Tokens from light.css only. */
+
+/* A row whose left column holds a heading and a line about it; both stay in view together */
+.row-head .row-title { position: static; margin-bottom: 14px; }
+.row-head p:last-child { margin-bottom: 0; }
+@media (min-width: 861px) { .row-head { position: sticky; top: calc(var(--head-h) + 28px); align-self: start; } }
+
+/* Records: a label or a date beside each entry (appointments, publications, talks, awards) */
+.record { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.record > li { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 6px 24px; padding: 22px 0 23px; border-bottom: 1px solid var(--line); }
+.record .when { font: 600 var(--fs-label)/1.5 var(--font); color: var(--cobalt); margin: 0; padding-top: 2px; }
+.record h3 { font-size: 1.125rem; line-height: 1.35; margin-bottom: 6px; }
+.record p:not(.when) { margin: 0; overflow-wrap: break-word; }
+.record p a { overflow-wrap: anywhere; }
+@media (max-width: 620px) { .record > li { grid-template-columns: 1fr; gap: 4px; } }
+
+/* The studio, after the three research interests */
+.studio-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow-soft); padding: clamp(22px, 3vw, 32px); margin: 28px 0 24px; }
+.studio-card h3 { font-size: 1.6rem; margin-bottom: 4px; }
+.studio-card h3 a { color: var(--ink); text-decoration: none; }
+.studio-card h3 a:hover { color: var(--cobalt); }
+.studio-card .studio-kind { font: 600 var(--fs-label)/1.4 var(--font); color: var(--cobalt); margin-bottom: 10px; }
+.studio-card p:last-child { margin-bottom: 0; }
+
+/* The flagship work: video beside its story */
+.flagship { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: var(--gap); align-items: center; margin-top: var(--section); }
+.flagship h3 { font-size: clamp(1.4rem, 2.2vw, 1.8rem); line-height: 1.2; margin-bottom: 14px; }
+.flagship p:last-child { margin-bottom: 0; }
+@media (max-width: 860px) { .flagship { grid-template-columns: 1fr; } }
+
+.profile-actions { margin-top: 22px; }
+.academic-page .band .btn { justify-self: start; }
