@@ -2,30 +2,14 @@
 
 ## Spotify Bio (artist profile)
 
-WELI is a Sydney-based Brazilian-born music artist, drawing on Latin roots, electronic textures, and live performance.  
-His work bridges club energy, storytelling, and cultural identity—built to move between mainstream pop spaces and bold creative experimentation without feeling forced.
-
-Think genre-fluid by design: Latin pulse, pop precision, electronic bite, and unexpected detours that still land as one world.
-The glue is WELI's quirky personality, confident delivery, and strong production design.
-
-Beyond music, WELI is also known for science-culture storytelling, with a PhD from The Australian National University and international recognition through **Kangaroo Time**, winner of the 2024 *Dance Your PhD* competition.  
-As a Brazilian-born, queer, immigrant artist in Australia, he builds music that celebrates movement, difference, and belonging.
-
-WELI is also the face and voice of **WildWooHoo**, a separate nature-science audio-visual project focused on social impact.
+WELI is an evolutionary ecologist by training, based in Sydney. He did his PhD on kangaroos at ANU and turned that research into Kangaroo Time, which won Dance Your PhD in 2024. Now he writes and sings Sci Pop: pop songs based on science and research, in English and Portuguese. His current songs are made from field recordings from research projects, mostly animal recordings, used with permission and credited to the species, place, researcher and project. The work is made through WildWooHoo Studio, which he founded.
 
 ## YouTube Bio (channel description)
 
-Sydney-based Brazilian-born music artist with movement, identity, and culture at the center.
+I am an evolutionary ecologist by training. I did my PhD on kangaroos at ANU and turned that research into Kangaroo Time, which won Dance Your PhD in 2024. I speak, host and run workshops, and now I write and sing Sci Pop: pop songs based on science and research.
 
-This is a genre-fluid universe: Latin, electronic, pop, and left-field moments blended to feel seamless, not awkward—powered by a quirky personality, confidence, and polished production.
+Music, films and live work, made through WildWooHoo Studio.
+Current project: songs from field recordings, mostly animal recordings, used with permission and credited.
 
-🎵 Music, visuals, and live performance  
-🌍 Latin roots, genre-fluid direction  
-🧪 Science-meets-art storytelling  
-🦘 Creator of *Kangaroo Time* (2024 Dance Your PhD winner)  
-
-I’m also the face and voice of **WildWooHoo** (nature-science inspired audio-visual projects for social impact).
-
-For inquiries:  
-📩 hello@drweli.com  
-🔔 https://www.youtube.com/@welimusician/?sub_confirmation=1
+For enquiries: hello@drweli.com
+https://www.youtube.com/@welimusician/?sub_confirmation=1
