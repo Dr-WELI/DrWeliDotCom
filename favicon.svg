@@ -1,4 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 360" role="img" aria-label="WildWooHoo logo">
-  <title>WildWooHoo logo</title>
-  <image href="/wwh-brand/monogram-exact.png" width="510" height="360" preserveAspectRatio="xMidYMid meet"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Weliton Menário Costa">
+  <title>Weliton Menário Costa</title>
+  <!-- Sketch traced from WELI's own Town Hall photo. No AI imagery. -->
+  <rect width="512" height="512" rx="112" fill="#3352d9"/>
+  <!-- jacket + open shirt, bottom edge only -->
+  <path d="M52 512 C76 452 158 428 256 428 C354 428 436 452 460 512 Z" fill="#171c26"/>
+  <path d="M202 434 L256 512 L310 434 L280 420 L256 466 L232 420 Z" fill="#f8f9fb"/>
+  <!-- ears -->
+  <ellipse cx="92" cy="276" rx="34" ry="52" fill="#eab086"/>
+  <ellipse cx="420" cy="276" rx="34" ry="52" fill="#eab086"/>
+  <!-- face -->
+  <path d="M256 40 C366 40 424 122 422 246 C420 366 352 452 256 452 C160 452 92 366 90 246 C88 122 146 40 256 40 Z" fill="#eab086"/>
+  <!-- cheek sketch shading -->
+  <g fill="none" stroke="#c97e4e" stroke-width="8" stroke-linecap="round" opacity="0.55">
+    <path d="M126 300 C140 340 164 372 196 392"/>
+    <path d="M386 300 C372 340 348 372 316 392"/>
+  </g>
+  <!-- beard: full jaw, mouth left clear -->
+  <path d="M94 240 C96 368 164 458 256 458 C348 458 416 368 418 240 C404 318 378 352 344 364 C330 338 300 326 256 326 C212 326 182 338 168 364 C134 352 108 318 94 240 Z" fill="#171c26"/>
+  <g stroke="#e8edfd" stroke-width="8" stroke-linecap="round" opacity="0.8">
+    <path d="M214 424 l16 12"/><path d="M256 436 l4 16"/><path d="M300 422 l-14 14"/>
+  </g>
+  <!-- hair, thick and swept up -->
+  <path d="M86 252 C62 110 146 22 256 22 C372 22 444 112 426 252 C414 166 378 118 322 104 C268 90 206 98 168 128 C126 160 98 200 86 252 Z" fill="#171c26"/>
+  <g fill="none" stroke="#3352d9" stroke-width="11" stroke-linecap="round">
+    <path d="M158 92 C202 56 276 48 338 76"/>
+    <path d="M138 132 C176 96 240 82 304 96"/>
+  </g>
+  <!-- brows -->
+  <path d="M142 214 C172 194 216 194 240 212" fill="none" stroke="#171c26" stroke-width="20" stroke-linecap="round"/>
+  <path d="M276 212 C302 194 346 194 374 214" fill="none" stroke="#171c26" stroke-width="20" stroke-linecap="round"/>
+  <!-- eyes, smiling -->
+  <path d="M160 252 C178 238 206 238 222 252" fill="none" stroke="#171c26" stroke-width="13" stroke-linecap="round"/>
+  <path d="M294 252 C312 238 340 238 356 252" fill="none" stroke="#171c26" stroke-width="13" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M264 246 C256 282 246 304 238 318 C252 332 276 332 288 320" fill="none" stroke="#171c26" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- moustache -->
+  <path d="M196 352 C226 334 286 334 316 352 C292 342 220 342 196 352 Z" fill="#171c26"/>
+  <!-- wide smile -->
+  <path d="M188 356 C222 342 290 342 324 356 C314 394 288 410 256 410 C224 410 198 394 188 356 Z" fill="#f8f9fb" stroke="#171c26" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M204 368 C236 382 276 382 308 368" fill="none" stroke="#171c26" stroke-width="8" stroke-linecap="round"/>
+  <!-- earring, his left ear -->
+  <circle cx="428" cy="326" r="11" fill="none" stroke="#f8f9fb" stroke-width="8"/>
 </svg>
