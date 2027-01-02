@@ -299,3 +299,20 @@ body.poster-page.media-page .proof strong { font-size: clamp(1.8rem, 4vw, 2.8rem
 .poster-close .btn, body.poster-page .band .btn { text-decoration: none; }
 body.poster-page.theme-school .band p, body.poster-page.press-page .band p { color: var(--ink-soft); }
 body.poster-page.theme-school .band a, body.poster-page.press-page .band a { color: var(--cobalt-press); text-decoration-color: var(--accent); }
+
+/* Performances, 2 Jan 2027: soft section breaks, old showreel photos */
+.home-page .section { border-top: 1px solid var(--line); }
+.home-page .setlist, .home-page .setlist li { border-color: var(--line); }
+.home-page .foot { border-top: 1px solid var(--line); }
+.showreel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 26px; }
+.showreel figure { margin: 0; overflow: hidden; border-radius: var(--r); aspect-ratio: 4 / 3; background: var(--mist); }
+.showreel img { width: 100%; height: 100%; object-fit: cover; display: block; animation: showreel-drift 14s ease-in-out infinite alternate; }
+.showreel figure:nth-child(2) img { animation-delay: -5s; }
+.showreel figure:nth-child(3) img { animation-delay: -9s; }
+@keyframes showreel-drift { from { transform: scale(1.02) translateX(-1%); } to { transform: scale(1.1) translateX(1.5%); } }
+.performance-list { list-style: none; margin: 0 0 24px; padding: 0; }
+.performance-list li { display: grid; grid-template-columns: 5.5rem minmax(0,1fr); gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.performance-list span { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--cobalt-press); padding-top: .2rem; }
+.performance-list p { margin: 0; font-size: 1.05rem; line-height: 1.5; }
+@media (max-width: 700px) { .showreel { grid-template-columns: 1fr 1fr; } .showreel figure:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; } .performance-list li { grid-template-columns: 4.2rem minmax(0,1fr); gap: 10px; } }
+@media (prefers-reduced-motion: reduce) { .showreel img { animation: none; } }
