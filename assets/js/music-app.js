@@ -13,7 +13,7 @@ const tracks = [
     subtitle: "Music Video · YouTube",
     embed: "https://www.youtube.com/embed/RoSYO3fApEc?rel=0",
     link: "https://youtu.be/RoSYO3fApEc?si=8G5b-VzZRXEnHRef",
-    cover: "/assets/img/release-el-doctor.jpg"
+    cover: "/assets/img/home-showreel-2.jpg"
   }
 ];
 
