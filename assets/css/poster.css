@@ -1,63 +1,64 @@
-/* drweli.com poster layer, 2 Jan 2027.
-   Loaded after light.css on the home and music pages only.
-   The idea is a gig poster and a record sleeve, not a product page:
-   warm paper, black rules, one yellow, numbered songs, plain captions.
-   No eyebrow labels, no gradient pills, no floating cards, no shadows. */
+/* drweli.com modern layer, 2 Jan 2027.
+   Loaded after light.css. Same cool light palette as the academic pages,
+   with the setlist and ruled-row structure kept so the pages do not read
+   as one template: numbered songs, plain captions, no eyebrow labels,
+   no gradients, no floating cards. */
 
 body.poster-page {
-  --paper: #fbf6ea;
-  --mist: #f3ead6;
-  --white: #fffdf7;
-  --line: #d8cbb2;
-  --ink: #1d1a14;
-  --ink-soft: #45403a;
-  --cobalt: #8a3b00;        /* links: burnt orange, readable on the paper */
-  --cobalt-press: #6d2e00;
-  --cobalt-tint: #f7e8c8;
-  --poster-yellow: #ffd33a;
-  --rule: 3px solid var(--ink);
-  --r: 2px;
-  --r-control: 2px;
+  --paper: #f8f9fb;
+  --mist: #eef1f6;
+  --white: #ffffff;
+  --line: #dde2ea;
+  --ink: #171c26;
+  --ink-soft: #545c6b;
+  --cobalt: #3352d9;
+  --cobalt-press: #2a45c2;
+  --cobalt-tint: #e8edfd;
+  --accent: #3352d9;
+  --accent-tint: #e8edfd;
+  --rule: 2px solid var(--ink);
+  --r: 12px;
+  --r-control: 999px;
   --shadow-soft: none;
   background: var(--paper);
 }
 
-body.poster-page ::selection { background: var(--poster-yellow); color: var(--ink); }
-body.poster-page :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 0; }
+body.poster-page ::selection { background: var(--accent); color: #fff; }
+body.poster-page :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 body.poster-page a { text-decoration-thickness: 1px; }
 
 /* ---------- Header: a strip at the top of the poster ---------- */
 body.poster-page .site-head {
-  background: var(--paper);
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-  border-bottom: var(--rule);
+  background: rgba(248, 249, 251, .88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
 }
 body.poster-page .brand { font-size: 1.3rem; font-weight: 650; letter-spacing: .01em; }
 body.poster-page .nav a { color: var(--ink); font-weight: 500; }
 body.poster-page .nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
-body.poster-page .nav a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--poster-yellow); }
-body.poster-page .burger { border: 2px solid var(--ink); border-radius: 2px; }
+body.poster-page .nav a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--accent); }
+body.poster-page .burger { border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
 
 /* Buttons are printed blocks, not pills */
 body.poster-page .btn {
   background: var(--ink);
-  color: var(--paper);
+  color: #fff;
   border: 2px solid var(--ink);
-  border-radius: 2px;
+  border-radius: var(--r-control);
   box-shadow: none;
   padding: 14px 22px;
 }
-body.poster-page .btn:hover { background: var(--poster-yellow); color: var(--ink); transform: none; }
+body.poster-page .btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; transform: none; }
 body.poster-page .btn-line {
-  background: transparent;
-  border: 2px solid var(--ink);
-  border-radius: 2px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
   color: var(--ink);
 }
-body.poster-page .btn-line:hover { background: var(--poster-yellow); color: var(--ink); }
-body.poster-page .btn-quiet { color: var(--ink); border-bottom: 2px solid var(--poster-yellow); }
-body.poster-page .btn-quiet:hover { background: var(--poster-yellow); }
+body.poster-page .btn-line:hover { background: var(--accent-tint); border-color: var(--accent); color: var(--ink); }
+body.poster-page .btn-quiet { color: var(--ink); border-bottom: 2px solid var(--accent); }
+body.poster-page .btn-quiet:hover { background: var(--accent-tint); }
 
 /* ---------- Home hero: name first, then the photo ---------- */
 .poster-hero { padding: clamp(28px, 5vw, 56px) 0 clamp(36px, 6vw, 64px); }
@@ -76,7 +77,7 @@ body.poster-page .btn-quiet:hover { background: var(--poster-yellow); }
   letter-spacing: 0;
   margin-top: 14px;
 }
-.poster-name .also mark { background: var(--poster-yellow); color: var(--ink); padding: 0 .18em; }
+.poster-name .also mark { background: var(--accent-tint); color: var(--cobalt-press); padding: 0 .18em; border-radius: 6px; }
 .poster-intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
 .poster-intro p { max-width: 58ch; }
 .poster-intro .lede { font-size: 1.22rem; line-height: 1.55; color: var(--ink); }
@@ -86,7 +87,8 @@ body.poster-page .btn-quiet:hover { background: var(--poster-yellow); }
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border: var(--rule);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
   background: var(--mist);
 }
 .poster-photo figcaption,
@@ -98,8 +100,8 @@ body.poster-page .btn-quiet:hover { background: var(--poster-yellow); }
   margin-top: 10px;
 }
 .listen-row { margin: 22px 0 0; font-weight: 550; color: var(--ink); }
-.listen-row a { color: var(--ink); text-decoration-color: var(--poster-yellow); text-decoration-thickness: 3px; text-underline-offset: 4px; }
-.listen-row a:hover { background: var(--poster-yellow); }
+.listen-row a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.listen-row a:hover { background: var(--accent-tint); }
 @media (max-width: 860px) {
   .poster-intro { grid-template-columns: 1fr; }
   .poster-photo { order: -1; }
@@ -133,10 +135,10 @@ body.poster-page h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); letter-spacing: -.0
 }
 .setlist .song { font-size: clamp(1.35rem, 3vw, 1.8rem); font-weight: 650; color: var(--ink); line-height: 1.15; letter-spacing: -.02em; }
 .setlist .song a { color: var(--ink); text-decoration: none; }
-.setlist .song a:hover { background: var(--poster-yellow); }
+.setlist .song a:hover { background: var(--accent-tint); }
 .setlist .note { grid-column: 2; margin: 2px 0 0; max-width: 62ch; }
 
-.video-plain { position: relative; aspect-ratio: 16 / 9; margin: 28px 0 10px; border: var(--rule); background: var(--ink); }
+.video-plain { position: relative; aspect-ratio: 16 / 9; margin: 28px 0 10px; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--ink); }
 .video-plain iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
 /* ---------- Offers: ruled rows a person can scan like a listing ---------- */
@@ -144,19 +146,20 @@ body.poster-page .ways { border-top: 1px solid var(--ink); }
 body.poster-page .ways a { border-bottom: 1px solid var(--ink); padding: 18px 4px 18px 0; }
 body.poster-page .ways h3 { font-size: clamp(1.25rem, 2.6vw, 1.6rem); }
 body.poster-page .ways a::after { border-color: var(--ink); }
-body.poster-page .ways a:hover h3 { color: var(--ink); background: var(--poster-yellow); justify-self: start; }
+body.poster-page .ways a:hover h3 { color: var(--ink); background: var(--accent-tint); justify-self: start; }
 
-/* Closing block: yellow poster strip */
-.poster-close { background: var(--poster-yellow); border-top: var(--rule); padding: clamp(36px, 6vw, 64px) 0; color: var(--ink); }
+/* Closing block: dark strip */
+.poster-close { background: var(--ink); border-top: 0; padding: clamp(36px, 6vw, 64px) 0; color: #fff; }
 .poster-close h2 { max-width: 22ch; }
-.poster-close p { max-width: 58ch; color: var(--ink); }
-.poster-close .btn:hover { background: var(--paper); }
+.poster-close p { max-width: 58ch; color: #d7dce6; }
+.poster-close .btn { background: #fff; border-color: #fff; color: var(--ink); }
+.poster-close .btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 
 /* ---------- Footer: sleeve credits ---------- */
 body.poster-page .foot { background: var(--paper); border-top: var(--rule); }
 body.poster-page .foot-name { font-size: 1.5rem; font-weight: 650; letter-spacing: -.01em; }
 body.poster-page .foot-h { color: var(--ink); font-weight: 650; }
-body.poster-page .foot-menus a:hover { background: var(--poster-yellow); text-decoration: none; }
+body.poster-page .foot-menus a:hover { background: var(--accent-tint); text-decoration: none; }
 body.poster-page .foot-bottom { border-top: 1px solid var(--line); }
 body.poster-page .foot-bottom .ai-note { max-width: 72ch; }
 
@@ -174,18 +177,18 @@ body.poster-page .listen a {
   min-height: 40px;
   color: var(--ink);
   text-decoration: underline;
-  text-decoration-color: var(--poster-yellow);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 3px;
   text-underline-offset: 4px;
 }
-body.poster-page .listen a:hover { background: var(--poster-yellow); color: var(--ink); }
+body.poster-page .listen a:hover { background: var(--accent-tint); color: var(--ink); }
 body.poster-page .player {
   background: transparent;
-  border: var(--rule);
-  border-radius: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
   box-shadow: none;
 }
-body.poster-page .player-frame { border-radius: 0; }
+body.poster-page .player-frame { border-radius: var(--r); }
 body.poster-page .music-track-card {
   background: transparent;
   border: 0;
@@ -193,7 +196,7 @@ body.poster-page .music-track-card {
   border-radius: 0;
   padding: 10px 2px;
 }
-body.poster-page .music-track-card img { border-radius: 0; }
+body.poster-page .music-track-card img { border-radius: 8px; }
 body.poster-page .music-track-card:hover,
 body.poster-page .music-track-card.active { background: var(--cobalt-tint); border-color: var(--ink); }
 body.poster-page .releases { gap: clamp(20px, 4vw, 40px); }
@@ -203,13 +206,14 @@ body.poster-page .release {
   border-radius: 0;
   box-shadow: none;
 }
-body.poster-page .release-video { border: var(--rule); }
+body.poster-page .release-video { border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
 body.poster-page .release-copy { padding: 12px 0 0; }
 body.poster-page .release-copy h3 { font-size: 1.35rem; }
 body.poster-page .row { border-top: 1px solid var(--ink); }
-body.poster-page .band { background: var(--poster-yellow); border-block: var(--rule); color: var(--ink); }
-body.poster-page .band p { color: var(--ink); }
-body.poster-page .band .btn:hover { background: var(--paper); }
+body.poster-page .band { background: var(--ink); border-block: 0; color: #fff; }
+body.poster-page .band p { color: #d7dce6; }
+body.poster-page .band .btn { background: #fff; border-color: #fff; color: var(--ink); }
+body.poster-page .band .btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 body.poster-page .chips a {
   border: 0;
   border-radius: 0;
@@ -217,28 +221,28 @@ body.poster-page .chips a {
   padding: 6px 0;
   color: var(--ink);
   text-decoration: underline;
-  text-decoration-color: var(--poster-yellow);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 3px;
   text-underline-offset: 4px;
 }
-body.poster-page .chips a:hover { background: var(--poster-yellow); color: var(--ink); }
+body.poster-page .chips a:hover { background: var(--accent-tint); color: var(--ink); }
 body.poster-page .faq { border-top: 1px solid var(--ink); }
 body.poster-page .faq details { border-bottom: 1px solid var(--ink); }
 body.poster-page .faq summary::after { border-color: var(--ink); }
-body.poster-page .music-mini-player { border: 2px solid var(--ink); border-radius: 2px; box-shadow: none; background: var(--paper); }
-body.poster-page .music-mini-player img { border-radius: 0; }
+body.poster-page .music-mini-player { border: 1px solid var(--line); border-radius: var(--r); box-shadow: 0 16px 40px -24px rgba(23, 28, 38, .45); background: var(--white); }
+body.poster-page .music-mini-player img { border-radius: 8px; }
 
 @media (prefers-reduced-motion: reduce) {
   body.poster-page * { transition: none !important; }
 }
 
-/* Short home, 2 Jan 2027: less text, same poster */
+/* Short home, 2 Jan 2027: less text, same system */
 .home-page .poster-hero { padding-bottom: clamp(28px, 4vw, 44px); }
 .home-page .section { padding: clamp(28px, 4vw, 44px) 0; }
 .home-page .poster-close { padding: clamp(28px, 4vw, 44px) 0; }
 .home-page .poster-line { font-size: 1.12rem; line-height: 1.55; max-width: 62ch; margin: 0 0 14px; }
-.home-page .poster-line a { color: var(--ink); font-weight: 600; text-decoration-color: var(--poster-yellow); text-decoration-thickness: 3px; text-underline-offset: 4px; }
-.home-page .poster-line a:hover { background: var(--poster-yellow); }
+.home-page .poster-line a { color: var(--ink); font-weight: 600; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.home-page .poster-line a:hover { background: var(--accent-tint); }
 .home-page #next .poster-photo img { aspect-ratio: 4 / 3; }
 @media (max-width: 860px) {
   .home-page .poster-hero { padding-top: 22px; }
@@ -246,7 +250,7 @@ body.poster-page .music-mini-player img { border-radius: 0; }
 }
 
 /* ---------- All pages on the same poster (academic, program, press, media) ----------
-   Same paper, rules and yellow as home/music. Structure varies by page:
+   Same palette and rules as home/music. Structure varies by page:
    academic keeps dated records, program pages mix ruled lists and columns,
    so no two pages are the same template with words swapped. */
 body.poster-page .masthead .kicker { display: none; }
@@ -262,16 +266,17 @@ body.poster-page .terms,
 body.poster-page .record { border-top: 1px solid var(--ink); }
 body.poster-page .terms li,
 body.poster-page .record > li { border-bottom: 1px solid var(--line); }
-body.poster-page .chips a { border: 2px solid var(--ink); border-radius: 2px; background: transparent; }
-body.poster-page .chips a:hover { background: var(--poster-yellow); color: var(--ink); }
-body.poster-page .band { background: var(--poster-yellow); border-block: var(--rule); }
-body.poster-page .band .btn:hover { background: var(--paper); }
+body.poster-page .chips a { border: 1px solid var(--line); border-radius: var(--r-control); background: var(--white); padding: 8px 14px; }
+body.poster-page .chips a:hover { background: var(--accent-tint); color: var(--ink); }
+body.poster-page .band { background: var(--ink); border-block: 0; color: #fff; }
+body.poster-page .band .btn { background: #fff; border-color: #fff; color: var(--ink); }
+body.poster-page .band .btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 body.poster-page .faq details { border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; box-shadow: none; }
 body.poster-page input,
 body.poster-page select,
-body.poster-page textarea { border: 2px solid var(--ink); border-radius: 2px; background: var(--white); box-shadow: none; }
+body.poster-page textarea { border: 1px solid var(--line); border-radius: 10px; background: var(--white); box-shadow: none; }
 body.poster-page figure img,
-body.poster-page .video-frame { border-radius: 0; }
+body.poster-page .video-frame { border-radius: var(--r); }
 
 /* Ruled list instead of a card grid, used on alternating program pages */
 body.poster-page .cards.list-rows { display: block; border-top: 1px solid var(--ink); }
@@ -282,8 +287,15 @@ body.poster-page .cards.list-rows .card ul { margin: 0; }
 @media (max-width: 760px) { body.poster-page .cards.list-rows .card { grid-template-columns: 1fr; } }
 
 /* Page accents: one small difference each, not a new system */
-body.poster-page.academic-page .record .when { color: var(--ink); background: var(--poster-yellow); justify-self: start; padding: 0 .35em; }
-body.poster-page.theme-school .band { background: var(--paper); }
+body.poster-page.academic-page .record .when { color: var(--cobalt-press); background: var(--accent-tint); justify-self: start; padding: 0 .45em; border-radius: 999px; }
+body.poster-page.theme-school .band { background: var(--mist); color: var(--ink); }
 body.poster-page.theme-university .masthead h1 { max-width: 20ch; }
-body.poster-page.press-page .band { background: var(--paper); }
+body.poster-page.press-page .band { background: var(--mist); color: var(--ink); }
 body.poster-page.media-page .proof strong { font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.02em; }
+
+/* Links inside the dark strips stay readable */
+.poster-close a, body.poster-page .band a { color: #fff; text-decoration-color: rgba(255,255,255,.55); }
+.poster-close a:hover, body.poster-page .band a:hover { background: rgba(255,255,255,.14); }
+.poster-close .btn, body.poster-page .band .btn { text-decoration: none; }
+body.poster-page.theme-school .band p, body.poster-page.press-page .band p { color: var(--ink-soft); }
+body.poster-page.theme-school .band a, body.poster-page.press-page .band a { color: var(--cobalt-press); text-decoration-color: var(--accent); }
