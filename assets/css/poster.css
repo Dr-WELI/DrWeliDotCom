@@ -231,3 +231,16 @@ body.poster-page .music-mini-player img { border-radius: 0; }
 @media (prefers-reduced-motion: reduce) {
   body.poster-page * { transition: none !important; }
 }
+
+/* Short home, 2 Jan 2027: less text, same poster */
+.home-page .poster-hero { padding-bottom: clamp(28px, 4vw, 44px); }
+.home-page .section { padding: clamp(28px, 4vw, 44px) 0; }
+.home-page .poster-close { padding: clamp(28px, 4vw, 44px) 0; }
+.home-page .poster-line { font-size: 1.12rem; line-height: 1.55; max-width: 62ch; margin: 0 0 14px; }
+.home-page .poster-line a { color: var(--ink); font-weight: 600; text-decoration-color: var(--poster-yellow); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.home-page .poster-line a:hover { background: var(--poster-yellow); }
+.home-page #next .poster-photo img { aspect-ratio: 4 / 3; }
+@media (max-width: 860px) {
+  .home-page .poster-hero { padding-top: 22px; }
+  .home-page #next .poster-photo img { aspect-ratio: 16 / 10; }
+}
