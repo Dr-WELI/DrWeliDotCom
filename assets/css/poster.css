@@ -1,0 +1,233 @@
+/* drweli.com poster layer, 2 Jan 2027.
+   Loaded after light.css on the home and music pages only.
+   The idea is a gig poster and a record sleeve, not a product page:
+   warm paper, black rules, one yellow, numbered songs, plain captions.
+   No eyebrow labels, no gradient pills, no floating cards, no shadows. */
+
+body.poster-page {
+  --paper: #fbf6ea;
+  --mist: #f3ead6;
+  --white: #fffdf7;
+  --line: #d8cbb2;
+  --ink: #1d1a14;
+  --ink-soft: #45403a;
+  --cobalt: #8a3b00;        /* links: burnt orange, readable on the paper */
+  --cobalt-press: #6d2e00;
+  --cobalt-tint: #f7e8c8;
+  --poster-yellow: #ffd33a;
+  --rule: 3px solid var(--ink);
+  --r: 2px;
+  --r-control: 2px;
+  --shadow-soft: none;
+  background: var(--paper);
+}
+
+body.poster-page ::selection { background: var(--poster-yellow); color: var(--ink); }
+body.poster-page :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 0; }
+body.poster-page a { text-decoration-thickness: 1px; }
+
+/* ---------- Header: a strip at the top of the poster ---------- */
+body.poster-page .site-head {
+  background: var(--paper);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: var(--rule);
+}
+body.poster-page .brand { font-size: 1.3rem; font-weight: 650; letter-spacing: .01em; }
+body.poster-page .nav a { color: var(--ink); font-weight: 500; }
+body.poster-page .nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+body.poster-page .nav a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--poster-yellow); }
+body.poster-page .burger { border: 2px solid var(--ink); border-radius: 2px; }
+
+/* Buttons are printed blocks, not pills */
+body.poster-page .btn {
+  background: var(--ink);
+  color: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 2px;
+  box-shadow: none;
+  padding: 14px 22px;
+}
+body.poster-page .btn:hover { background: var(--poster-yellow); color: var(--ink); transform: none; }
+body.poster-page .btn-line {
+  background: transparent;
+  border: 2px solid var(--ink);
+  border-radius: 2px;
+  color: var(--ink);
+}
+body.poster-page .btn-line:hover { background: var(--poster-yellow); color: var(--ink); }
+body.poster-page .btn-quiet { color: var(--ink); border-bottom: 2px solid var(--poster-yellow); }
+body.poster-page .btn-quiet:hover { background: var(--poster-yellow); }
+
+/* ---------- Home hero: name first, then the photo ---------- */
+.poster-hero { padding: clamp(28px, 5vw, 56px) 0 clamp(36px, 6vw, 64px); }
+.poster-name {
+  font-size: clamp(2.9rem, 9.5vw, 7.2rem);
+  line-height: .98;
+  letter-spacing: -.03em;
+  font-weight: 650;
+  margin: 0 0 18px;
+  max-width: 12ch;
+}
+.poster-name .also {
+  display: block;
+  font-size: clamp(1.15rem, 2.6vw, 1.6rem);
+  font-weight: 550;
+  letter-spacing: 0;
+  margin-top: 14px;
+}
+.poster-name .also mark { background: var(--poster-yellow); color: var(--ink); padding: 0 .18em; }
+.poster-intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
+.poster-intro p { max-width: 58ch; }
+.poster-intro .lede { font-size: 1.22rem; line-height: 1.55; color: var(--ink); }
+.poster-photo { margin: 0; }
+.poster-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: var(--rule);
+  background: var(--mist);
+}
+.poster-photo figcaption,
+.credits {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: .8125rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin-top: 10px;
+}
+.listen-row { margin: 22px 0 0; font-weight: 550; color: var(--ink); }
+.listen-row a { color: var(--ink); text-decoration-color: var(--poster-yellow); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.listen-row a:hover { background: var(--poster-yellow); }
+@media (max-width: 860px) {
+  .poster-intro { grid-template-columns: 1fr; }
+  .poster-photo { order: -1; }
+  .poster-photo img { aspect-ratio: 16 / 10; }
+}
+
+/* ---------- Sections: a heading and a rule, nothing above the heading ---------- */
+body.poster-page .section { padding: clamp(40px, 6vw, 72px) 0; border-top: var(--rule); }
+body.poster-page .section.deep { background: transparent; }
+body.poster-page h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); letter-spacing: -.025em; margin: 0 0 22px; }
+.poster-cols { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
+.poster-cols p { max-width: 62ch; }
+@media (max-width: 860px) { .poster-cols { grid-template-columns: 1fr; } }
+
+/* ---------- Setlist: numbered songs with dotted leaders ---------- */
+.setlist { list-style: none; margin: 0 0 8px; padding: 0; counter-reset: track; border-top: 1px solid var(--ink); }
+.setlist li {
+  counter-increment: track;
+  display: grid;
+  grid-template-columns: 3.2rem minmax(0, 1fr);
+  gap: 4px 14px;
+  padding: 16px 0 14px;
+  border-bottom: 1px solid var(--ink);
+}
+.setlist li::before {
+  content: counter(track, decimal-leading-zero);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: .95rem;
+  color: var(--ink-soft);
+  padding-top: .35rem;
+}
+.setlist .song { font-size: clamp(1.35rem, 3vw, 1.8rem); font-weight: 650; color: var(--ink); line-height: 1.15; letter-spacing: -.02em; }
+.setlist .song a { color: var(--ink); text-decoration: none; }
+.setlist .song a:hover { background: var(--poster-yellow); }
+.setlist .note { grid-column: 2; margin: 2px 0 0; max-width: 62ch; }
+
+.video-plain { position: relative; aspect-ratio: 16 / 9; margin: 28px 0 10px; border: var(--rule); background: var(--ink); }
+.video-plain iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------- Offers: ruled rows a person can scan like a listing ---------- */
+body.poster-page .ways { border-top: 1px solid var(--ink); }
+body.poster-page .ways a { border-bottom: 1px solid var(--ink); padding: 18px 4px 18px 0; }
+body.poster-page .ways h3 { font-size: clamp(1.25rem, 2.6vw, 1.6rem); }
+body.poster-page .ways a::after { border-color: var(--ink); }
+body.poster-page .ways a:hover h3 { color: var(--ink); background: var(--poster-yellow); justify-self: start; }
+
+/* Closing block: yellow poster strip */
+.poster-close { background: var(--poster-yellow); border-top: var(--rule); padding: clamp(36px, 6vw, 64px) 0; color: var(--ink); }
+.poster-close h2 { max-width: 22ch; }
+.poster-close p { max-width: 58ch; color: var(--ink); }
+.poster-close .btn:hover { background: var(--paper); }
+
+/* ---------- Footer: sleeve credits ---------- */
+body.poster-page .foot { background: var(--paper); border-top: var(--rule); }
+body.poster-page .foot-name { font-size: 1.5rem; font-weight: 650; letter-spacing: -.01em; }
+body.poster-page .foot-h { color: var(--ink); font-weight: 650; }
+body.poster-page .foot-menus a:hover { background: var(--poster-yellow); text-decoration: none; }
+body.poster-page .foot-bottom { border-top: 1px solid var(--line); }
+body.poster-page .foot-bottom .ai-note { max-width: 72ch; }
+
+/* ---------- Music page on the same poster ---------- */
+body.poster-page .masthead { background: var(--paper); border-bottom: var(--rule); }
+body.poster-page .music-hero h1 { font-size: clamp(3.6rem, 10vw, 7rem); font-weight: 650; }
+body.poster-page .lede { color: var(--ink); }
+.genre-line { margin: 0 0 26px; color: var(--ink-soft); font-size: var(--fs-small); }
+body.poster-page .listen { gap: 6px 18px; }
+body.poster-page .listen a {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 6px 0;
+  min-height: 40px;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--poster-yellow);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+body.poster-page .listen a:hover { background: var(--poster-yellow); color: var(--ink); }
+body.poster-page .player {
+  background: transparent;
+  border: var(--rule);
+  border-radius: 2px;
+  box-shadow: none;
+}
+body.poster-page .player-frame { border-radius: 0; }
+body.poster-page .music-track-card {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--ink);
+  border-radius: 0;
+  padding: 10px 2px;
+}
+body.poster-page .music-track-card img { border-radius: 0; }
+body.poster-page .music-track-card:hover,
+body.poster-page .music-track-card.active { background: var(--cobalt-tint); border-color: var(--ink); }
+body.poster-page .releases { gap: clamp(20px, 4vw, 40px); }
+body.poster-page .release {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+body.poster-page .release-video { border: var(--rule); }
+body.poster-page .release-copy { padding: 12px 0 0; }
+body.poster-page .release-copy h3 { font-size: 1.35rem; }
+body.poster-page .row { border-top: 1px solid var(--ink); }
+body.poster-page .band { background: var(--poster-yellow); border-block: var(--rule); color: var(--ink); }
+body.poster-page .band p { color: var(--ink); }
+body.poster-page .band .btn:hover { background: var(--paper); }
+body.poster-page .chips a {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 6px 0;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--poster-yellow);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+body.poster-page .chips a:hover { background: var(--poster-yellow); color: var(--ink); }
+body.poster-page .faq { border-top: 1px solid var(--ink); }
+body.poster-page .faq details { border-bottom: 1px solid var(--ink); }
+body.poster-page .faq summary::after { border-color: var(--ink); }
+body.poster-page .music-mini-player { border: 2px solid var(--ink); border-radius: 2px; box-shadow: none; background: var(--paper); }
+body.poster-page .music-mini-player img { border-radius: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  body.poster-page * { transition: none !important; }
+}
