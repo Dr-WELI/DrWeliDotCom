@@ -244,3 +244,46 @@ body.poster-page .music-mini-player img { border-radius: 0; }
   .home-page .poster-hero { padding-top: 22px; }
   .home-page #next .poster-photo img { aspect-ratio: 16 / 10; }
 }
+
+/* ---------- All pages on the same poster (academic, program, press, media) ----------
+   Same paper, rules and yellow as home/music. Structure varies by page:
+   academic keeps dated records, program pages mix ruled lists and columns,
+   so no two pages are the same template with words swapped. */
+body.poster-page .masthead .kicker { display: none; }
+body.poster-page .kicker { color: var(--ink); font-weight: 650; margin-bottom: 8px; }
+body.poster-page .masthead h1 { font-size: clamp(2.6rem, 7vw, 5.2rem); line-height: 1; letter-spacing: -.03em; font-weight: 650; max-width: 16ch; }
+body.poster-page .card,
+body.poster-page .studio-card { background: transparent; border: 0; border-top: var(--rule); border-radius: 0; box-shadow: none; padding: 20px 0 4px; }
+body.poster-page .cards { gap: 28px clamp(24px, 4vw, 56px); }
+body.poster-page .proof { background: transparent; border-bottom: var(--rule); }
+body.poster-page .proof li { border-left: 0; padding-left: 0; }
+body.poster-page .proof strong { font-size: 1.05rem; }
+body.poster-page .terms,
+body.poster-page .record { border-top: 1px solid var(--ink); }
+body.poster-page .terms li,
+body.poster-page .record > li { border-bottom: 1px solid var(--line); }
+body.poster-page .chips a { border: 2px solid var(--ink); border-radius: 2px; background: transparent; }
+body.poster-page .chips a:hover { background: var(--poster-yellow); color: var(--ink); }
+body.poster-page .band { background: var(--poster-yellow); border-block: var(--rule); }
+body.poster-page .band .btn:hover { background: var(--paper); }
+body.poster-page .faq details { border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; box-shadow: none; }
+body.poster-page input,
+body.poster-page select,
+body.poster-page textarea { border: 2px solid var(--ink); border-radius: 2px; background: var(--white); box-shadow: none; }
+body.poster-page figure img,
+body.poster-page .video-frame { border-radius: 0; }
+
+/* Ruled list instead of a card grid, used on alternating program pages */
+body.poster-page .cards.list-rows { display: block; border-top: 1px solid var(--ink); }
+body.poster-page .cards.list-rows .card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 6px clamp(24px, 4vw, 56px); border-top: 0; border-bottom: 1px solid var(--line); padding: 18px 0; }
+body.poster-page .cards.list-rows .card h3 { margin: 0; font-size: 1.25rem; }
+body.poster-page .cards.list-rows .card p,
+body.poster-page .cards.list-rows .card ul { margin: 0; }
+@media (max-width: 760px) { body.poster-page .cards.list-rows .card { grid-template-columns: 1fr; } }
+
+/* Page accents: one small difference each, not a new system */
+body.poster-page.academic-page .record .when { color: var(--ink); background: var(--poster-yellow); justify-self: start; padding: 0 .35em; }
+body.poster-page.theme-school .band { background: var(--paper); }
+body.poster-page.theme-university .masthead h1 { max-width: 20ch; }
+body.poster-page.press-page .band { background: var(--paper); }
+body.poster-page.media-page .proof strong { font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.02em; }
